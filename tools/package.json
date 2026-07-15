@@ -1,0 +1,26 @@
+{
+  "name": "scene-mining-tools",
+  "private": true,
+  "type": "module",
+  "description": "Mine HarmonyOS ArkTS kit-driven feature scenes (unified CLI).",
+  "bin": {
+    "scene-mining": "./scene_mining.ts"
+  },
+  "scripts": {
+    "start": "bun run scene_mining.ts",
+    "all": "bun run scene_mining.ts",
+    "kit": "bun run scene_mining.ts kit",
+    "file": "bun run scene_mining.ts file",
+    "merge": "bun run scene_mining.ts merge",
+    "finalize": "bun run scene_mining.ts finalize",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "json5": "^2.2.3",
+    "web-tree-sitter": "0.25.10"
+  },
+  "devDependencies": {
+    "bun-types": "^1.3.14"
+  }
+}

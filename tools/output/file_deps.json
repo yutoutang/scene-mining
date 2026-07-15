@@ -1,0 +1,1568 @@
+{
+  "components/module_text_reader/src/main/ets/views/TextRead.ets": {
+    "upstream": [
+      "commons/lib_news_feed_details/src/main/ets/views/ArticleFeedDetails.ets",
+      "components/module_text_reader/Index.ets"
+    ],
+    "downstream": [
+      "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets",
+      "components/module_login/src/main/ets/viewmodel/AggregatedLoginVM.ets",
+      "components/module_text_reader/src/main/ets/Common/Model.ets",
+      "components/module_text_reader/src/main/ets/Common/ParamsTransform.ets",
+      "components/module_text_reader/src/main/ets/Components/ReadIcon.ets",
+      "components/module_text_reader/src/main/ets/utils/Utils.ets"
+    ]
+  },
+  "components/module_text_reader/src/main/ets/Common/ParamsTransform.ets": {
+    "upstream": [
+      "components/module_text_reader/src/main/ets/views/TextRead.ets"
+    ],
+    "downstream": [
+      "components/module_text_reader/src/main/ets/Common/Model.ets"
+    ]
+  },
+  "components/module_text_reader/src/main/ets/Components/ReadIcon.ets": {
+    "upstream": [
+      "components/module_text_reader/src/main/ets/views/TextRead.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_text_reader/src/main/ets/Common/Model.ets"
+    ]
+  },
+  "components/module_personal_info/src/main/ets/common/WindowModel.ets": {
+    "upstream": [
+      "components/module_personal_info/src/main/ets/common/CustomModifier.ets",
+      "components/module_personal_info/src/main/ets/components/EnterPhoneNumber.ets",
+      "components/module_personal_info/src/main/ets/components/EnterTextArea.ets",
+      "components/module_personal_info/src/main/ets/components/EnterTextInput.ets",
+      "components/module_personal_info/src/main/ets/viewmodels/PersonalInfoViewVM.ets",
+      "components/module_personal_info/src/main/ets/views/PersonalInfoView.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_app_setting/src/main/ets/models/FontModel.ets",
+      "components/module_membership/src/main/ets/viewmodel/MemberShipVM.ets",
+      "components/module_personal_info/src/main/ets/common/ContextUtils.ets"
+    ]
+  },
+  "components/module_personal_info/src/main/ets/common/ContextUtils.ets": {
+    "upstream": [
+      "components/module_personal_info/src/main/ets/common/WindowModel.ets",
+      "components/module_personal_info/src/main/ets/components/EnterPhoneNumber.ets",
+      "components/module_personal_info/src/main/ets/views/ListCard.ets",
+      "components/module_personal_info/src/main/ets/views/PersonalInfoView.ets"
+    ],
+    "downstream": [
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets"
+    ]
+  },
+  "components/module_personal_info/src/main/ets/components/ChooseAvatar.ets": {
+    "upstream": [
+      "components/module_personal_info/src/main/ets/views/ListCard.ets"
+    ],
+    "downstream": [
+      "components/module_articlepost/hvigorfile.ts",
+      "components/module_personal_info/src/main/ets/common/ConfigModel.ets",
+      "components/module_personal_info/src/main/ets/common/Constant.ets",
+      "components/module_personal_info/src/main/ets/common/ErrorMsgMap.ets",
+      "components/module_personal_info/src/main/ets/common/FormModel.ets"
+    ]
+  },
+  "components/module_swipeplayer/src/main/ets/views/PageCastControl.ets": {
+    "upstream": [],
+    "downstream": [
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "components/module_post/src/main/ets/constants/Constants.ets",
+      "components/module_swipeplayer/src/main/ets/components/ControlPanel.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoCard.ets",
+      "components/module_swipeplayer/src/main/ets/constants/Constants.ets",
+      "components/module_swipeplayer/src/main/ets/models/PlayerSliderModel.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/PageCastControlVM.ets"
+    ]
+  },
+  "components/module_swipeplayer/src/main/ets/views/LandscapeVideo.ets": {
+    "upstream": [
+      "components/module_swipeplayer/Index.ets",
+      "components/module_swipeplayer/src/main/ets/models/PlayerSliderModel.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "components/module_post/src/main/ets/constants/Constants.ets",
+      "components/module_swipeplayer/src/main/ets/components/Battery.ets",
+      "components/module_swipeplayer/src/main/ets/components/PlayerSlider.ets",
+      "components/module_swipeplayer/src/main/ets/components/PlayerSpeedRateView.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoCard.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoProgressBar.ets",
+      "components/module_swipeplayer/src/main/ets/constants/Constants.ets",
+      "components/module_swipeplayer/src/main/ets/constants/EventKey.ets",
+      "components/module_swipeplayer/src/main/ets/models/PlayerSliderModel.ets",
+      "components/module_swipeplayer/src/main/ets/utils/VolumeAndBright.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/LandscapeVideoVM.ets",
+      "components/module_swipeplayer/src/main/ets/views/VideoSwipePlayer.ets"
+    ]
+  },
+  "components/module_swipeplayer/src/main/ets/controller/VideoCastController.ets": {
+    "upstream": [
+      "components/module_swipeplayer/src/main/ets/components/VideoCard.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/PageCastControlVM.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoCardModel.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoPlayerModel.ets"
+    ],
+    "downstream": [
+      "commons/lib_av_details/src/main/ets/model/VideoModel.ets",
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "commons/lib_common/src/main/ets/utils/GlobalUtils.ets",
+      "components/module_app_setting/src/main/ets/models/FontModel.ets",
+      "components/module_articlepost/hvigorfile.ts",
+      "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoPlayerView.ets",
+      "components/module_swipeplayer/src/main/ets/type/Index.ets"
+    ]
+  },
+  "components/module_swipeplayer/src/main/ets/controller/VideoSessionController.ets": {
+    "upstream": [
+      "components/module_audioplayer/src/main/ets/AudioService.ets",
+      "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoCard.ets",
+      "components/module_swipeplayer/src/main/ets/service/VideoPlayService.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/LandscapeVideoVM.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/PageCastControlVM.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoCardModel.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoPlayerModel.ets",
+      "components/module_swipeplayer/src/main/ets/views/VideoSwipePlayer.ets"
+    ],
+    "downstream": [
+      "commons/lib_av_details/src/main/ets/model/VideoModel.ets",
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets",
+      "components/module_swipeplayer/src/main/ets/type/Index.ets",
+      "components/module_swipeplayer/src/main/ets/utils/BackgroundTaskUtils.ets",
+      "components/module_swipeplayer/src/main/ets/views/VideoSwipePlayer.ets"
+    ]
+  },
+  "components/module_swipeplayer/src/main/ets/utils/Util.ets": {
+    "upstream": [
+      "commons/lib_av_details/src/main/ets/components/AudioListSelect.ets",
+      "commons/lib_av_details/src/main/ets/viewmodel/VideoViewModel.ets",
+      "components/module_swipeplayer/Index.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoCard.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoPlayerView.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoProgressBar.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/LandscapeVideoVM.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/PageCastControlVM.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/SwipePlayerModel.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoCardModel.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoPlayerModel.ets",
+      "components/module_swipeplayer/src/main/ets/views/VideoSwipePlayer.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_app_setting/src/main/ets/components/SettingSelectDialog.ets",
+      "components/module_app_setting/src/main/ets/models/FontModel.ets",
+      "components/module_articlepost/hvigorfile.ts",
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets",
+      "components/module_swipeplayer/src/main/ets/controller/AVPlayerController.ets",
+      "components/module_swipeplayer/src/main/ets/controller/AVPlayerManager.ets",
+      "components/module_swipeplayer/src/main/ets/type/Index.ets",
+      "components/module_swipeplayer/src/main/ets/utils/Logger.ets"
+    ]
+  },
+  "components/module_swipeplayer/src/main/ets/utils/VolumeAndBright.ets": {
+    "upstream": [
+      "components/module_swipeplayer/src/main/ets/viewmodel/LandscapeVideoVM.ets",
+      "components/module_swipeplayer/src/main/ets/views/LandscapeVideo.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_swipeplayer/src/main/ets/models/PlayerSliderModel.ets",
+      "components/module_swipeplayer/src/main/ets/utils/Logger.ets"
+    ]
+  },
+  "components/module_swipeplayer/src/main/ets/utils/Logger.ets": {
+    "upstream": [
+      "components/module_swipeplayer/src/main/ets/components/VideoCard.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoPlayerView.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoProgressBar.ets",
+      "components/module_swipeplayer/src/main/ets/controller/AVPlayerController.ets",
+      "components/module_swipeplayer/src/main/ets/controller/AVPlayerManager.ets",
+      "components/module_swipeplayer/src/main/ets/models/PlayerSliderModel.ets",
+      "components/module_swipeplayer/src/main/ets/utils/Util.ets",
+      "components/module_swipeplayer/src/main/ets/utils/VolumeAndBright.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/LandscapeVideoVM.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/SwipePlayerModel.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoCardModel.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoPlayerModel.ets",
+      "components/module_swipeplayer/src/main/ets/views/VideoSwipePlayer.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_swipeplayer/src/main/ets/utils/BackgroundTaskUtils.ets": {
+    "upstream": [
+      "components/module_swipeplayer/src/main/ets/controller/VideoSessionController.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_swipeplayer/src/main/ets/viewmodel/PageCastControlVM.ets": {
+    "upstream": [
+      "components/module_swipeplayer/src/main/ets/viewmodel/LandscapeVideoVM.ets",
+      "components/module_swipeplayer/src/main/ets/views/PageCastControl.ets"
+    ],
+    "downstream": [
+      "commons/lib_av_details/src/main/ets/model/VideoModel.ets",
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoCard.ets",
+      "components/module_swipeplayer/src/main/ets/controller/AVPlayerController.ets",
+      "components/module_swipeplayer/src/main/ets/controller/VideoCardPlayerController.ets",
+      "components/module_swipeplayer/src/main/ets/controller/VideoCastController.ets",
+      "components/module_swipeplayer/src/main/ets/controller/VideoSessionController.ets",
+      "components/module_swipeplayer/src/main/ets/models/BreakpointModel.ets",
+      "components/module_swipeplayer/src/main/ets/models/GlobalConfigModel.ets",
+      "components/module_swipeplayer/src/main/ets/type/Index.ets",
+      "components/module_swipeplayer/src/main/ets/utils/Util.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/LandscapeVideoVM.ets"
+    ]
+  },
+  "components/module_swipeplayer/src/main/ets/viewmodel/SwipePlayerModel.ets": {
+    "upstream": [
+      "components/module_swipeplayer/src/main/ets/components/VideoCard.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoPlayerView.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoPlayerModel.ets"
+    ],
+    "downstream": [
+      "commons/lib_av_details/src/main/ets/model/VideoModel.ets",
+      "components/module_swipeplayer/src/main/ets/controller/AVPlayerController.ets",
+      "components/module_swipeplayer/src/main/ets/controller/AVPlayerManager.ets",
+      "components/module_swipeplayer/src/main/ets/controller/PlayerLayoutSize.ets",
+      "components/module_swipeplayer/src/main/ets/type/Index.ets",
+      "components/module_swipeplayer/src/main/ets/utils/Logger.ets",
+      "components/module_swipeplayer/src/main/ets/utils/Util.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/LandscapeVideoVM.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoPlayerModel.ets"
+    ]
+  },
+  "components/module_swipeplayer/src/main/ets/viewmodel/VideoCardModel.ets": {
+    "upstream": [
+      "components/module_swipeplayer/src/main/ets/components/VideoCard.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoPlayerModel.ets"
+    ],
+    "downstream": [
+      "commons/lib_av_details/src/main/ets/model/VideoModel.ets",
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "components/module_swipeplayer/src/main/ets/constants/Constants.ets",
+      "components/module_swipeplayer/src/main/ets/controller/AVPlayerController.ets",
+      "components/module_swipeplayer/src/main/ets/controller/AVPlayerManager.ets",
+      "components/module_swipeplayer/src/main/ets/controller/VideoCardPlayerController.ets",
+      "components/module_swipeplayer/src/main/ets/controller/VideoCastController.ets",
+      "components/module_swipeplayer/src/main/ets/controller/VideoSessionController.ets",
+      "components/module_swipeplayer/src/main/ets/models/BreakpointModel.ets",
+      "components/module_swipeplayer/src/main/ets/models/VideoNetworkModel.ets",
+      "components/module_swipeplayer/src/main/ets/type/Index.ets",
+      "components/module_swipeplayer/src/main/ets/utils/Logger.ets",
+      "components/module_swipeplayer/src/main/ets/utils/Util.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/LandscapeVideoVM.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoPlayerModel.ets"
+    ]
+  },
+  "components/module_advertisement/src/main/ets/components/Advertisement.ets": {
+    "upstream": [
+      "commons/lib_native_components/src/main/ets/components/AdvertisementCard.ets",
+      "components/module_advertisement/Index.ets"
+    ],
+    "downstream": [
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "components/module_advertisement/src/main/ets/utils/OaidUtils.ets"
+    ]
+  },
+  "components/module_advertisement/src/main/ets/utils/OaidUtils.ets": {
+    "upstream": [
+      "components/module_advertisement/src/main/ets/components/Advertisement.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_imagepreview/src/main/ets/components/SwiperMovingPhotoItem.ets": {
+    "upstream": [
+      "components/module_imagepreview/src/main/ets/components/SwiperItemRender.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/GlobalUtils.ets",
+      "components/module_imagepreview/src/main/ets/constants/Constants.ets",
+      "components/module_imagepreview/src/main/ets/models/ImagePreviewOptions.ets",
+      "components/module_imagepreview/src/main/ets/models/PreviewModel.ets",
+      "components/module_imagepreview/src/main/ets/movingPhotoXComp/AvPlayerController.ets",
+      "components/module_imagepreview/src/main/ets/movingPhotoXComp/MovingPhotoXComp.ets",
+      "components/module_imagepreview/src/main/ets/utils/Utils.ets",
+      "components/module_imagepreview/src/main/ets/viewmodel/MovingPhotoVM.ets",
+      "components/module_imagepreview/src/main/ets/viewmodel/PreviewViewModel.ets",
+      "components/module_post/src/main/ets/constants/Constants.ets"
+    ]
+  },
+  "components/module_imagepreview/src/main/ets/utils/Utils.ets": {
+    "upstream": [
+      "components/module_imagepreview/src/main/ets/components/SwiperItemRender.ets",
+      "components/module_imagepreview/src/main/ets/components/SwiperMovingPhotoItem.ets",
+      "components/module_imagepreview/src/main/ets/viewmodel/PreviewViewModel.ets"
+    ],
+    "downstream": [
+      "components/module_imagepreview/src/main/ets/components/ImagePreviewComponent.ets",
+      "components/module_imagepreview/src/main/ets/models/PreviewModel.ets"
+    ]
+  },
+  "components/module_imagepreview/src/main/ets/utils/PromptActionTool.ets": {
+    "upstream": [
+      "commons/lib_common/src/main/ets/utils/PopViewUtils.ets",
+      "components/module_app_setting/src/main/ets/common/PopViewUtils.ets",
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets",
+      "components/module_imagepreview/src/main/ets/components/ImagePreviewComponent.ets",
+      "components/module_imagepreview/src/main/ets/viewmodel/PreviewViewModel.ets",
+      "components/module_imagepreview/src/main/ets/views/ImagePreview.ets",
+      "components/module_membership/src/main/ets/util/PopViewUtils.ets",
+      "components/module_search/src/main/ets/common/PopViewUtils.ets"
+    ],
+    "downstream": [
+      "commons/lib_av_details/src/main/ets/utils/PipUINodeController.ets",
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets",
+      "components/module_imagepreview/src/main/ets/models/ImagePreviewOptions.ets",
+      "components/module_imagepreview/src/main/ets/models/PreviewModel.ets",
+      "components/module_imagepreview/src/main/ets/models/PromptActionBaseBean.ets",
+      "components/module_imagepreview/src/main/ets/utils/PreviewUtils.ets"
+    ]
+  },
+  "components/module_imagepreview/src/main/ets/movingPhotoXComp/AvPlayerController.ets": {
+    "upstream": [
+      "components/module_imagepreview/src/main/ets/components/SwiperMovingPhotoItem.ets",
+      "components/module_imagepreview/src/main/ets/movingPhotoXComp/MovingPhotoXComp.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_audioplayer/src/main/ets/controller/MediaController.ets",
+      "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets",
+      "components/module_imagepreview/src/main/ets/components/SwiperItemRender.ets",
+      "components/module_imagepreview/src/main/ets/models/AVPlayerState.ets"
+    ]
+  },
+  "components/module_imagepreview/src/main/ets/viewmodel/MovingPhotoVM.ets": {
+    "upstream": [
+      "components/module_imagepreview/src/main/ets/components/SwiperMovingPhotoItem.ets"
+    ],
+    "downstream": [
+      "components/module_imagepreview/src/main/ets/models/PreviewModel.ets"
+    ]
+  },
+  "components/module_search/src/main/ets/views/SearchView.ets": {
+    "upstream": [
+      "commons/lib_search/src/main/ets/components/NewsSearchEntry.ets",
+      "components/module_search/Index.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "components/module_search/src/main/ets/common/Constant.ets",
+      "components/module_search/src/main/ets/common/GridRowColSetting.ets",
+      "components/module_search/src/main/ets/common/PopViewUtils.ets",
+      "components/module_search/src/main/ets/components/GuessLike.ets",
+      "components/module_search/src/main/ets/components/HistorySearch.ets",
+      "components/module_search/src/main/ets/components/HotSearch.ets",
+      "components/module_search/src/main/ets/components/SearchAutoComplete.ets",
+      "components/module_search/src/main/ets/components/SearchBar.ets",
+      "components/module_search/src/main/ets/https/Apis.ets",
+      "components/module_search/src/main/ets/types/Type.ets",
+      "components/module_search/src/main/ets/viewmodel/SearchViewModel.ets"
+    ]
+  },
+  "components/module_search/src/main/ets/views/ResultPage.ets": {
+    "upstream": [],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "components/module_search/src/main/ets/common/Constant.ets",
+      "components/module_search/src/main/ets/common/GridRowColSetting.ets",
+      "components/module_search/src/main/ets/common/PopViewUtils.ets",
+      "components/module_search/src/main/ets/components/GuessLike.ets",
+      "components/module_search/src/main/ets/components/HistorySearch.ets",
+      "components/module_search/src/main/ets/components/HotSearch.ets",
+      "components/module_search/src/main/ets/components/SearchAutoComplete.ets",
+      "components/module_search/src/main/ets/components/SearchBar.ets",
+      "components/module_search/src/main/ets/components/SearchResult.ets",
+      "components/module_search/src/main/ets/types/Type.ets",
+      "components/module_search/src/main/ets/viewmodel/SearchViewModel.ets"
+    ]
+  },
+  "components/module_search/src/main/ets/common/PopViewUtils.ets": {
+    "upstream": [
+      "components/module_search/src/main/ets/common/LoadingUtil.ets",
+      "components/module_search/src/main/ets/views/ResultPage.ets",
+      "components/module_search/src/main/ets/views/SearchView.ets"
+    ],
+    "downstream": [
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets",
+      "components/module_imagepreview/src/main/ets/utils/PromptActionTool.ets"
+    ]
+  },
+  "components/module_search/src/main/ets/common/BasicDataSource.ets": {
+    "upstream": [
+      "components/module_search/src/main/ets/components/SearchAutoComplete.ets",
+      "components/module_search/src/main/ets/components/SearchResult.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_search/src/main/ets/components/HistorySearch.ets": {
+    "upstream": [
+      "components/module_search/src/main/ets/views/ResultPage.ets",
+      "components/module_search/src/main/ets/views/SearchView.ets"
+    ],
+    "downstream": [
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "commons/lib_preview_page/oh_modules/module_newsfeed/src/main/ets/components/ArticleTextEllipsis.ets",
+      "components/module_search/src/main/ets/common/Constant.ets",
+      "components/module_search/src/main/ets/common/GridRowColSetting.ets",
+      "components/module_search/src/main/ets/types/Type.ets"
+    ]
+  },
+  "components/module_search/src/main/ets/components/SearchBar.ets": {
+    "upstream": [
+      "components/module_search/src/main/ets/views/ResultPage.ets",
+      "components/module_search/src/main/ets/views/SearchView.ets"
+    ],
+    "downstream": [
+      "components/module_search/src/main/ets/viewmodel/SearchViewModel.ets"
+    ]
+  },
+  "components/module_search/src/main/ets/viewmodel/SearchViewModel.ets": {
+    "upstream": [
+      "components/module_search/Index.ets",
+      "components/module_search/src/main/ets/components/GuessLike.ets",
+      "components/module_search/src/main/ets/components/SearchAutoComplete.ets",
+      "components/module_search/src/main/ets/components/SearchBar.ets",
+      "components/module_search/src/main/ets/components/SearchResult.ets",
+      "components/module_search/src/main/ets/views/ResultPage.ets",
+      "components/module_search/src/main/ets/views/SearchView.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "components/module_app_setting/src/main/ets/models/FontModel.ets",
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets",
+      "components/module_search/src/main/ets/common/LoadingUtil.ets",
+      "components/module_search/src/main/ets/types/Type.ets"
+    ]
+  },
+  "components/module_channeledit/src/main/ets/components/ChannelsSortEdit.ets": {
+    "upstream": [
+      "components/module_channeledit/src/main/ets/views/ChannelEdit.ets"
+    ],
+    "downstream": [
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "components/module_channeledit/src/main/ets/constants/Constants.ets",
+      "components/module_channeledit/src/main/ets/model/Model.ets",
+      "components/module_post/src/main/ets/constants/Constants.ets"
+    ]
+  },
+  "components/module_audioplayer/src/main/ets/AudioService.ets": {
+    "upstream": [
+      "commons/lib_av_details/src/main/ets/utils/AVSessionUtils.ets",
+      "commons/lib_av_details/src/main/ets/views/AudioDetails.ets",
+      "components/module_audioplayer/Index.ets"
+    ],
+    "downstream": [
+      "components/module_audioplayer/src/main/ets/utils/BackgroundUtils.ets",
+      "components/module_audioplayer/src/main/ets/utils/MediaTools.ets",
+      "components/module_swipeplayer/src/main/ets/controller/VideoSessionController.ets"
+    ]
+  },
+  "components/module_audioplayer/src/main/ets/utils/AudioUtils.ets": {
+    "upstream": [
+      "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_audioplayer/src/main/ets/utils/BackgroundUtils.ets": {
+    "upstream": [
+      "components/module_audioplayer/src/main/ets/AudioService.ets",
+      "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_audioplayer/src/main/ets/utils/Utils.ets": {
+    "upstream": [
+      "components/module_audioplayer/src/main/ets/viewmodel/AudioViewModel.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_audioplayer/src/main/ets/utils/MediaTools.ets": {
+    "upstream": [
+      "components/module_audioplayer/src/main/ets/AudioService.ets",
+      "components/module_audioplayer/src/main/ets/components/AudioSubWindowPlayer.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_audioplayer/src/main/ets/components/AudioSubWindowPlayer.ets",
+      "components/module_audioplayer/src/main/ets/constants/Constants.ets",
+      "components/module_audioplayer/src/main/ets/constants/EventMap.ets",
+      "components/module_audioplayer/src/main/ets/viewmodel/AudioViewModel.ets",
+      "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets"
+    ]
+  },
+  "components/module_audioplayer/src/main/ets/animation/PlayerAnimation.ets": {
+    "upstream": [
+      "components/module_audioplayer/src/main/ets/AudioPlayer.ets",
+      "components/module_audioplayer/src/main/ets/components/AudioSubWindowPlayer.ets",
+      "components/module_audioplayer/src/main/ets/viewmodel/AudioViewModel.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets"
+    ]
+  },
+  "components/module_audioplayer/src/main/ets/viewmodel/AudioViewModel.ets": {
+    "upstream": [
+      "commons/lib_av_details/src/main/ets/utils/WindowUtils.ets",
+      "commons/lib_preview_page/oh_modules/module_transition/src/main/ets/sessions/LongTakeAnimationProperties.ets",
+      "commons/lib_preview_page/oh_modules/module_transition/src/main/ets/utils/ComponentAttrUtils.ets",
+      "components/module_audioplayer/src/main/ets/components/AudioSubWindowPlayer.ets",
+      "components/module_audioplayer/src/main/ets/utils/MediaTools.ets",
+      "components/module_imagepreview/src/main/ets/viewmodel/PreviewViewModel.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_audioplayer/src/main/ets/animation/PlayerAnimation.ets",
+      "components/module_audioplayer/src/main/ets/constants/Constants.ets",
+      "components/module_audioplayer/src/main/ets/constants/EventMap.ets",
+      "components/module_audioplayer/src/main/ets/model/ControlStateModel.ets",
+      "components/module_audioplayer/src/main/ets/model/WindowPosition.ets",
+      "components/module_audioplayer/src/main/ets/utils/Utils.ets",
+      "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets"
+    ]
+  },
+  "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets": {
+    "upstream": [
+      "commons/lib_av_details/src/main/ets/viewmodel/VideoPipViewModel.ets",
+      "components/module_audioplayer/src/main/ets/AudioPlayer.ets",
+      "components/module_audioplayer/src/main/ets/animation/PlayerAnimation.ets",
+      "components/module_audioplayer/src/main/ets/components/AudioSubWindowPlayer.ets",
+      "components/module_audioplayer/src/main/ets/components/ControlAreaComponent.ets",
+      "components/module_audioplayer/src/main/ets/controller/MediaController.ets",
+      "components/module_audioplayer/src/main/ets/utils/MediaTools.ets",
+      "components/module_audioplayer/src/main/ets/viewmodel/AudioViewModel.ets",
+      "components/module_imagepreview/src/main/ets/movingPhotoXComp/AvPlayerController.ets",
+      "components/module_swipeplayer/src/main/ets/controller/VideoCastController.ets",
+      "components/module_swipeplayer/src/main/ets/controller/VideoSessionController.ets",
+      "components/module_swipeplayer/src/main/ets/viewmodel/VideoPlayerModel.ets",
+      "components/module_text_reader/src/main/ets/views/TextRead.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_audioplayer/src/main/ets/model/AudioData.ets",
+      "components/module_audioplayer/src/main/ets/model/ControlStateModel.ets",
+      "components/module_audioplayer/src/main/ets/utils/AudioUtils.ets",
+      "components/module_audioplayer/src/main/ets/utils/BackgroundUtils.ets",
+      "components/module_swipeplayer/src/main/ets/controller/VideoSessionController.ets",
+      "components/module_swipeplayer/src/main/ets/views/VideoSwipePlayer.ets"
+    ]
+  },
+  "components/module_post/src/main/ets/components/PublishPostComp.ets": {
+    "upstream": [
+      "components/module_post/Index.ets",
+      "components/module_post/src/main/ets/samples/Sample1.ets",
+      "features/business_home/src/main/ets/pages/NewsPost.ets",
+      "features/business_interaction/src/main/ets/pages/PublishPostPage.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets",
+      "components/module_imagepreview/src/main/ets/models/ImagePreviewOptions.ets",
+      "components/module_imagepreview/src/main/ets/models/PreviewModel.ets",
+      "components/module_imagepreview/src/main/ets/views/ImagePreview.ets",
+      "components/module_post/src/main/ets/components/ContactSheetView.ets",
+      "components/module_post/src/main/ets/components/RichEditorView.ets",
+      "components/module_post/src/main/ets/components/TopicSheetView.ets",
+      "components/module_post/src/main/ets/constants/Constants.ets",
+      "components/module_post/src/main/ets/controller/PostController.ets",
+      "components/module_post/src/main/ets/controller/RichEditorViewController.ets",
+      "components/module_post/src/main/ets/types/Types.ets",
+      "components/module_post/src/main/ets/utils/Common.ets",
+      "components/module_post/src/main/ets/utils/FileUtils.ets",
+      "components/module_post/src/main/ets/utils/LocationUtils.ets",
+      "components/module_post/src/main/ets/utils/MediaUtils.ets",
+      "components/module_post/src/main/ets/utils/PermissionUtils.ets"
+    ]
+  },
+  "components/module_post/src/main/ets/utils/FileUtils.ets": {
+    "upstream": [
+      "components/module_post/Index.ets",
+      "components/module_post/src/main/ets/components/PublishPostComp.ets",
+      "features/business_home/src/main/ets/pages/NewsPost.ets",
+      "features/business_interaction/src/main/ets/viewmodels/PublishPostVM.ets"
+    ],
+    "downstream": [
+      "components/module_articlepost/hvigorfile.ts"
+    ]
+  },
+  "components/module_post/src/main/ets/utils/PermissionUtils.ets": {
+    "upstream": [
+      "components/module_post/src/main/ets/components/PublishPostComp.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/models/BundleInfo.ets"
+    ]
+  },
+  "components/module_post/src/main/ets/utils/LocationUtils.ets": {
+    "upstream": [
+      "components/module_post/src/main/ets/components/PublishPostComp.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_post/src/main/ets/utils/MediaUtils.ets": {
+    "upstream": [
+      "components/module_post/src/main/ets/components/PublishPostComp.ets"
+    ],
+    "downstream": [
+      "components/module_post/src/main/ets/constants/Constants.ets",
+      "components/module_swipeplayer/src/main/ets/controller/AVPlayerManager.ets"
+    ]
+  },
+  "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets": {
+    "upstream": [
+      "commons/lib_common/src/main/ets/utils/ContextUtils.ets",
+      "commons/lib_common/src/main/ets/utils/PopViewUtils.ets",
+      "components/module_app_setting/src/main/ets/common/ContextUtils.ets",
+      "components/module_app_setting/src/main/ets/common/PopViewUtils.ets",
+      "components/module_consent_dialog/Index.ets",
+      "components/module_consent_dialog/src/main/ets/components/PrivacyConsent.ets",
+      "components/module_feedback/src/main/ets/utils/ContextUtils.ets",
+      "components/module_feedback/src/main/ets/viewmodels/FeedbackFormVM.ets",
+      "components/module_imagepreview/src/main/ets/utils/PromptActionTool.ets",
+      "components/module_login/src/main/ets/utils/ContextUtils.ets",
+      "components/module_membership/src/main/ets/util/PopViewUtils.ets",
+      "components/module_personal_info/src/main/ets/common/ContextUtils.ets",
+      "components/module_post/src/main/ets/components/PublishPostComp.ets",
+      "components/module_search/src/main/ets/common/PopViewUtils.ets",
+      "components/module_search/src/main/ets/viewmodel/SearchViewModel.ets",
+      "components/module_share/src/main/ets/utils/FileUtils.ets",
+      "components/module_share/src/main/ets/utils/QQShareUtils.ets",
+      "components/module_share/src/main/ets/utils/SystemShareUtils.ets",
+      "components/module_share/src/main/ets/utils/WXShareUtils.ets",
+      "components/module_share/src/main/ets/utils/WeiboShareUtils.ets",
+      "components/module_swipeplayer/src/main/ets/utils/Util.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "components/module_consent_dialog/src/main/ets/common/CustomTypes.ets",
+      "components/module_consent_dialog/src/main/ets/components/PrivacyConsent.ets",
+      "components/module_consent_dialog/src/main/ets/viewmodels/PrivacyConsentVM.ets",
+      "components/module_imagepreview/src/main/ets/utils/PromptActionTool.ets"
+    ]
+  },
+  "components/module_consent_dialog/src/main/ets/pages/PrivacyConsentH5Page.ets": {
+    "upstream": [],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "components/module_consent_dialog/src/main/ets/common/CustomTypes.ets",
+      "components/module_consent_dialog/src/main/ets/viewmodels/FinalAvoidAreaVM.ets"
+    ]
+  },
+  "components/module_consent_dialog/src/main/ets/common/WindowListener.ets": {
+    "upstream": [
+      "components/module_consent_dialog/src/main/ets/components/PrivacyConsent.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "commons/lib_preview_page/oh_modules/module_newsfeed/src/main/ets/utils/Model.ets",
+      "components/module_consent_dialog/src/main/ets/viewmodels/FinalAvoidAreaVM.ets",
+      "components/module_membership/src/main/ets/viewmodel/MemberShipVM.ets"
+    ]
+  },
+  "components/module_flexlayout/src/main/ets/factory/FrameNodeFactory.ets": {
+    "upstream": [
+      "components/module_flexlayout/src/main/ets/viewmodel/FlexLayoutEngine.ets",
+      "components/module_flexlayout/src/main/ets/views/FlexLayout.ets"
+    ],
+    "downstream": [
+      "commons/lib_av_details/src/main/ets/utils/PipUINodeController.ets",
+      "commons/lib_common/src/main/ets/utils/GlobalUtils.ets",
+      "commons/lib_native_components/src/main/ets/components/AdvertisementCard.ets",
+      "commons/lib_news_api/src/main/ets/params/response/LayoutResponse.ets",
+      "components/module_digital_newspaper/src/main/ets/common/AreaModel.ets",
+      "components/module_flexlayout/src/main/ets/builder/listNodeBuilder/ListNodeBuilder.ets",
+      "components/module_flexlayout/src/main/ets/builder/scrollNodeBuild/ScrollNodeBuilder.ets",
+      "components/module_flexlayout/src/main/ets/factory/NativeNodeFactory.ets",
+      "components/module_flexlayout/src/main/ets/model/CommonModel.ets",
+      "components/module_flexlayout/src/main/ets/model/Model.ets",
+      "components/module_flexlayout/src/main/ets/utils/Utils.ets",
+      "components/module_imagepreview/src/main/ets/models/BaseOptions.ets"
+    ]
+  },
+  "components/module_flexlayout/src/main/ets/utils/NodeBuilderConfig.ets": {
+    "upstream": [
+      "components/module_flexlayout/src/main/ets/factory/NativeNodeFactory.ets",
+      "components/module_flexlayout/src/main/ets/viewmodel/FlexLayoutEngine.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/GlobalUtils.ets",
+      "components/module_flexlayout/src/main/ets/model/CommonModel.ets"
+    ]
+  },
+  "components/module_articlepost/src/main/ets/components/EasyEditor.ets": {
+    "upstream": [
+      "components/module_articlepost/src/main/ets/views/ArticlePost.ets"
+    ],
+    "downstream": [
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "components/module_app_setting/src/main/ets/components/CommonConfirmDialog.ets",
+      "components/module_app_setting/src/main/ets/models/FontModel.ets",
+      "components/module_articlepost/src/main/ets/model/Model.ets",
+      "components/module_articlepost/src/main/ets/options/tinymce.ts",
+      "components/module_articlepost/src/main/ets/utils/Bridge.ets",
+      "components/module_articlepost/src/main/ets/utils/Controller.ets",
+      "components/module_articlepost/src/main/ets/utils/Index.ts"
+    ]
+  },
+  "components/module_feedback/src/main/ets/utils/ValidationUtils.ets": {
+    "upstream": [
+      "components/module_feedback/src/main/ets/viewmodels/FeedbackFormVM.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_feedback/src/main/ets/utils/FileUtils.ets": {
+    "upstream": [
+      "components/module_feedback/src/main/ets/http/Api.ets",
+      "components/module_feedback/src/main/ets/http/MockDB.ets"
+    ],
+    "downstream": [
+      "components/module_articlepost/hvigorfile.ts",
+      "components/module_feedback/src/main/ets/common/CustomTypes.ets",
+      "components/module_feedback/src/main/ets/utils/ContextUtils.ets",
+      "components/module_login/src/main/ets/utils/WXLoginService.ets"
+    ]
+  },
+  "components/module_feedback/src/main/ets/utils/PickImageUtils.ets": {
+    "upstream": [
+      "components/module_feedback/src/main/ets/pages/FeedbackSubmitPage.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_feedback/src/main/ets/utils/ContextUtils.ets": {
+    "upstream": [
+      "components/module_feedback/src/main/ets/pages/FeedbackSubmitPage.ets",
+      "components/module_feedback/src/main/ets/utils/FileUtils.ets"
+    ],
+    "downstream": [
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets"
+    ]
+  },
+  "components/module_feedback/src/main/ets/viewmodels/FeedbackFormVM.ets": {
+    "upstream": [
+      "components/module_feedback/src/main/ets/pages/FeedbackSubmitPage.ets"
+    ],
+    "downstream": [
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets",
+      "components/module_feedback/src/main/ets/common/Config.ets",
+      "components/module_feedback/src/main/ets/models/FeedbackSubmitDTO.ets",
+      "components/module_feedback/src/main/ets/utils/ValidationUtils.ets"
+    ]
+  },
+  "components/module_app_setting/src/main/ets/common/FileUtils.ets": {
+    "upstream": [
+      "components/module_app_setting/src/main/ets/viewmodels/SettingVM.ets"
+    ],
+    "downstream": [
+      "components/module_app_setting/src/main/ets/common/Logger.ets",
+      "components/module_articlepost/hvigorfile.ts"
+    ]
+  },
+  "components/module_app_setting/src/main/ets/common/AppGalleryUtils.ets": {
+    "upstream": [
+      "components/module_app_setting/src/main/ets/viewmodels/SettingAboutVM.ets",
+      "components/module_app_setting/src/main/ets/viewmodels/SettingVM.ets"
+    ],
+    "downstream": [
+      "components/module_app_setting/src/main/ets/common/Logger.ets"
+    ]
+  },
+  "components/module_app_setting/src/main/ets/common/Logger.ets": {
+    "upstream": [
+      "components/module_app_setting/src/main/ets/common/AppGalleryUtils.ets",
+      "components/module_app_setting/src/main/ets/common/FileUtils.ets",
+      "components/module_app_setting/src/main/ets/common/FontUtils.ets",
+      "components/module_app_setting/src/main/ets/common/PopViewUtils.ets",
+      "components/module_app_setting/src/main/ets/common/TelephoneUtils.ets",
+      "components/module_app_setting/src/main/ets/models/WindowModel.ets",
+      "components/module_app_setting/src/main/ets/viewmodels/SettingAboutVM.ets",
+      "components/module_app_setting/src/main/ets/viewmodels/SettingH5VM.ets",
+      "components/module_app_setting/src/main/ets/viewmodels/SettingVM.ets",
+      "components/module_share/src/main/ets/utils/FileUtils.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_app_setting/src/main/ets/common/TelephoneUtils.ets": {
+    "upstream": [
+      "components/module_app_setting/src/main/ets/viewmodels/SettingAboutVM.ets"
+    ],
+    "downstream": [
+      "components/module_app_setting/src/main/ets/common/Logger.ets"
+    ]
+  },
+  "components/module_app_setting/src/main/ets/common/ContextUtils.ets": {
+    "upstream": [
+      "components/module_app_setting/src/main/ets/components/LogoutBtn.ets",
+      "components/module_app_setting/src/main/ets/models/WindowModel.ets",
+      "components/module_app_setting/src/main/ets/pages/SettingFont.ets",
+      "components/module_app_setting/src/main/ets/viewmodels/SettingAboutVM.ets",
+      "components/module_app_setting/src/main/ets/viewmodels/SettingFontVM.ets",
+      "components/module_app_setting/src/main/ets/viewmodels/SettingVM.ets",
+      "components/module_app_setting/src/main/ets/views/SettingView.ets"
+    ],
+    "downstream": [
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets"
+    ]
+  },
+  "components/module_app_setting/src/main/ets/viewmodels/SettingAboutVM.ets": {
+    "upstream": [
+      "components/module_app_setting/src/main/ets/pages/SettingAbout.ets"
+    ],
+    "downstream": [
+      "components/module_app_setting/src/main/ets/common/AppGalleryUtils.ets",
+      "components/module_app_setting/src/main/ets/common/ContextUtils.ets",
+      "components/module_app_setting/src/main/ets/common/Logger.ets",
+      "components/module_app_setting/src/main/ets/common/TelephoneUtils.ets",
+      "components/module_app_setting/src/main/ets/models/BaseViewModel.ets"
+    ]
+  },
+  "components/module_app_setting/src/main/ets/viewmodels/SettingH5VM.ets": {
+    "upstream": [
+      "components/module_app_setting/src/main/ets/pages/SettingH5.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "components/module_app_setting/src/main/ets/common/Logger.ets",
+      "components/module_app_setting/src/main/ets/models/BaseViewModel.ets",
+      "components/module_app_setting/src/main/ets/types/SettingType.ets"
+    ]
+  },
+  "components/module_app_setting/src/main/ets/viewmodels/SettingVM.ets": {
+    "upstream": [
+      "components/module_app_setting/src/main/ets/views/SettingView.ets"
+    ],
+    "downstream": [
+      "components/module_app_setting/src/main/ets/common/AppGalleryUtils.ets",
+      "components/module_app_setting/src/main/ets/common/ContextUtils.ets",
+      "components/module_app_setting/src/main/ets/common/FileUtils.ets",
+      "components/module_app_setting/src/main/ets/common/Logger.ets",
+      "components/module_app_setting/src/main/ets/components/CommonConfirmDialog.ets",
+      "components/module_app_setting/src/main/ets/constants/LightDarkOptions.ets",
+      "components/module_app_setting/src/main/ets/models/BaseViewModel.ets",
+      "components/module_app_setting/src/main/ets/models/CustomConfigModel.ets",
+      "components/module_app_setting/src/main/ets/models/FontModel.ets",
+      "components/module_app_setting/src/main/ets/types/SettingItem.ets",
+      "components/module_app_setting/src/main/ets/types/SettingType.ets",
+      "components/module_personal_info/src/main/ets/common/FormModel.ets"
+    ]
+  },
+  "components/module_share/src/main/ets/ShareService.ets": {
+    "upstream": [
+      "components/module_share/Index.ets",
+      "components/module_share/src/main/ets/utils/QQShareUtils.ets",
+      "components/module_share/src/main/ets/utils/WXShareUtils.ets"
+    ],
+    "downstream": [
+      "components/module_share/libs/weibo_open_sdk/Index.ets",
+      "components/module_share/src/main/ets/model/WXApiWrap.ets"
+    ]
+  },
+  "components/module_share/src/main/ets/SharePicker.ets": {
+    "upstream": [
+      "commons/lib_news_feed_details/src/main/ets/viewmodel/NewsFeedVM.ets",
+      "commons/lib_preview_page/oh_modules/lib_widget/src/main/ets/components/BaseShare.ets",
+      "commons/lib_preview_page/oh_modules/lib_widget/src/main/ets/utils/ShareUtils.ets",
+      "components/module_share/Index.ets",
+      "components/module_share/src/main/ets/model/ShareConfigModel.ets",
+      "components/module_share/src/main/ets/utils/SystemShareUtils.ets"
+    ],
+    "downstream": [
+      "components/module_app_setting/src/main/ets/models/FontModel.ets",
+      "components/module_share/src/main/ets/common/ShareEnum.ets",
+      "components/module_share/src/main/ets/common/ShareParams.ets",
+      "components/module_share/src/main/ets/model/ShareConfigModel.ets",
+      "components/module_share/src/main/ets/model/WXApiWrap.ets",
+      "components/module_share/src/main/ets/utils/FileUtils.ets",
+      "components/module_share/src/main/ets/utils/PopViewUtils.ets",
+      "components/module_share/src/main/ets/utils/SystemShareUtils.ets",
+      "components/module_share/src/main/ets/utils/WXShareUtils.ets",
+      "components/module_share/src/main/ets/views/ShareView.ets"
+    ]
+  },
+  "components/module_share/src/main/ets/views/ShareView.ets": {
+    "upstream": [
+      "components/module_share/src/main/ets/SharePicker.ets"
+    ],
+    "downstream": [
+      "components/module_share/src/main/ets/common/Constants.ets",
+      "components/module_share/src/main/ets/common/PanelData.ets",
+      "components/module_share/src/main/ets/common/ShareEnum.ets",
+      "components/module_share/src/main/ets/common/ShareParams.ets",
+      "components/module_share/src/main/ets/components/PosterSharePanel.ets",
+      "components/module_share/src/main/ets/components/UnifiedSharePanel.ets",
+      "components/module_share/src/main/ets/model/ShareConfigModel.ets",
+      "components/module_share/src/main/ets/model/WXApiWrap.ets",
+      "components/module_share/src/main/ets/screenshot/Screenshot.ets",
+      "components/module_share/src/main/ets/utils/FileUtils.ets",
+      "components/module_share/src/main/ets/utils/SystemShareUtils.ets",
+      "components/module_share/src/main/ets/utils/WXShareUtils.ets"
+    ]
+  },
+  "components/module_share/src/main/ets/model/ShareConfigModel.ets": {
+    "upstream": [
+      "components/module_share/src/main/ets/SharePicker.ets",
+      "components/module_share/src/main/ets/components/PosterSharePanel.ets",
+      "components/module_share/src/main/ets/components/UnifiedSharePanel.ets",
+      "components/module_share/src/main/ets/utils/WeiboShareUtils.ets",
+      "components/module_share/src/main/ets/views/ShareView.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_membership/src/main/ets/viewmodel/MemberShipVM.ets",
+      "components/module_share/src/main/ets/SharePicker.ets",
+      "components/module_share/src/main/ets/common/Constants.ets"
+    ]
+  },
+  "components/module_share/src/main/ets/model/WXApiWrap.ets": {
+    "upstream": [
+      "components/module_share/src/main/ets/SharePicker.ets",
+      "components/module_share/src/main/ets/ShareService.ets",
+      "components/module_share/src/main/ets/utils/WXShareUtils.ets",
+      "components/module_share/src/main/ets/views/ShareView.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "commons/lib_common/src/main/ets/utils/GlobalUtils.ets"
+    ]
+  },
+  "components/module_share/src/main/ets/utils/QQShareUtils.ets": {
+    "upstream": [
+      "components/module_share/src/main/ets/components/PanelItem.ets"
+    ],
+    "downstream": [
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets",
+      "components/module_share/src/main/ets/ShareService.ets",
+      "components/module_share/src/main/ets/common/ShareParams.ets"
+    ]
+  },
+  "components/module_share/src/main/ets/utils/SystemShareUtils.ets": {
+    "upstream": [
+      "components/module_feedcomment/src/main/ets/components/PressAction.ets",
+      "components/module_share/src/main/ets/SharePicker.ets",
+      "components/module_share/src/main/ets/components/PanelItem.ets",
+      "components/module_share/src/main/ets/views/ShareView.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets",
+      "components/module_share/src/main/ets/SharePicker.ets",
+      "components/module_share/src/main/ets/common/ShareEnum.ets",
+      "components/module_share/src/main/ets/common/ShareParams.ets",
+      "components/module_share/src/main/ets/utils/FileUtils.ets"
+    ]
+  },
+  "components/module_share/src/main/ets/utils/PopViewUtils.ets": {
+    "upstream": [
+      "components/module_share/src/main/ets/SharePicker.ets",
+      "components/module_share/src/main/ets/utils/WXShareUtils.ets",
+      "components/module_share/src/main/ets/utils/WeiboShareUtils.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_share/src/main/ets/utils/FileUtils.ets": {
+    "upstream": [
+      "components/module_share/Index.ets",
+      "components/module_share/src/main/ets/SharePicker.ets",
+      "components/module_share/src/main/ets/components/PanelItem.ets",
+      "components/module_share/src/main/ets/utils/SystemShareUtils.ets",
+      "components/module_share/src/main/ets/utils/WXShareUtils.ets",
+      "components/module_share/src/main/ets/views/ShareView.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/GlobalUtils.ets",
+      "commons/lib_common/src/main/ets/utils/Logger.ets",
+      "components/module_app_setting/src/main/ets/common/Logger.ets",
+      "components/module_articlepost/hvigorfile.ts",
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets"
+    ]
+  },
+  "components/module_share/src/main/ets/utils/WXShareUtils.ets": {
+    "upstream": [
+      "components/module_share/src/main/ets/SharePicker.ets",
+      "components/module_share/src/main/ets/components/PanelItem.ets",
+      "components/module_share/src/main/ets/views/ShareView.ets"
+    ],
+    "downstream": [
+      "components/module_app_setting/src/main/ets/models/FontModel.ets",
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets",
+      "components/module_share/src/main/ets/ShareService.ets",
+      "components/module_share/src/main/ets/common/ShareEnum.ets",
+      "components/module_share/src/main/ets/common/ShareParams.ets",
+      "components/module_share/src/main/ets/model/WXApiWrap.ets",
+      "components/module_share/src/main/ets/utils/FileUtils.ets",
+      "components/module_share/src/main/ets/utils/PopViewUtils.ets"
+    ]
+  },
+  "components/module_share/src/main/ets/utils/WeiboShareUtils.ets": {
+    "upstream": [
+      "components/module_share/src/main/ets/components/PanelItem.ets"
+    ],
+    "downstream": [
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets",
+      "components/module_share/libs/weibo_open_sdk/Index.ets",
+      "components/module_share/src/main/ets/common/ShareParams.ets",
+      "components/module_share/src/main/ets/model/ShareConfigModel.ets",
+      "components/module_share/src/main/ets/utils/PopViewUtils.ets"
+    ]
+  },
+  "components/module_login/src/main/ets/views/ProtocolWebView.ets": {
+    "upstream": [],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "components/module_login/src/main/ets/common/Constant.ets",
+      "components/module_login/src/main/ets/model/Index.ets"
+    ]
+  },
+  "components/module_login/src/main/ets/components/AgreePrivacyBox.ets": {
+    "upstream": [
+      "components/module_login/src/main/ets/components/AggregatedLogin.ets",
+      "components/module_login/src/main/ets/components/OtherLoginPage.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "components/module_login/src/main/ets/common/Constant.ets",
+      "components/module_login/src/main/ets/model/Index.ets",
+      "components/module_login/src/main/ets/viewmodel/AggregatedLoginVM.ets"
+    ]
+  },
+  "components/module_login/src/main/ets/components/AggregatedLogin.ets": {
+    "upstream": [
+      "components/module_login/Index.ets",
+      "components/module_login/src/main/ets/views/AggregatedLoginPage.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "components/module_login/src/main/ets/common/Constant.ets",
+      "components/module_login/src/main/ets/components/AgreePrivacyBox.ets",
+      "components/module_login/src/main/ets/model/Index.ets",
+      "components/module_login/src/main/ets/utils/ContextUtils.ets",
+      "components/module_login/src/main/ets/utils/LoginSheetUtils.ets",
+      "components/module_login/src/main/ets/utils/Utils.ets",
+      "components/module_login/src/main/ets/viewmodel/AggregatedLoginVM.ets",
+      "components/module_post/src/main/ets/constants/Constants.ets"
+    ]
+  },
+  "components/module_login/src/main/ets/utils/PopViewUtils.ets": {
+    "upstream": [
+      "components/module_login/src/main/ets/utils/LoginSheetUtils.ets"
+    ],
+    "downstream": []
+  },
+  "components/module_login/src/main/ets/utils/WXApiUtils.ets": {
+    "upstream": [
+      "components/module_login/src/main/ets/components/OtherLoginPage.ets",
+      "components/module_login/src/main/ets/utils/WXLoginService.ets",
+      "components/module_login/src/main/ets/viewmodel/AggregatedLoginVM.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "commons/lib_common/src/main/ets/utils/GlobalUtils.ets"
+    ]
+  },
+  "components/module_login/src/main/ets/utils/WXLoginService.ets": {
+    "upstream": [
+      "commons/lib_common/src/main/ets/utils/ReadRawfile.ets",
+      "components/module_feedback/src/main/ets/utils/FileUtils.ets",
+      "components/module_login/Index.ets",
+      "components/module_login/src/main/ets/viewmodel/AggregatedLoginVM.ets",
+      "components/module_membership/src/main/ets/util/JWSUtil.ets"
+    ],
+    "downstream": [
+      "components/module_login/src/main/ets/utils/WXApiUtils.ets"
+    ]
+  },
+  "components/module_login/src/main/ets/utils/ContextUtils.ets": {
+    "upstream": [
+      "components/module_login/src/main/ets/components/AggregatedLogin.ets",
+      "components/module_login/src/main/ets/viewmodel/AggregatedLoginVM.ets"
+    ],
+    "downstream": [
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets"
+    ]
+  },
+  "components/module_login/src/main/ets/viewmodel/AggregatedLoginVM.ets": {
+    "upstream": [
+      "components/module_login/src/main/ets/components/AggregatedLogin.ets",
+      "components/module_login/src/main/ets/components/AgreePrivacyBox.ets",
+      "components/module_login/src/main/ets/components/OtherLoginPage.ets",
+      "components/module_text_reader/src/main/ets/views/TextRead.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "components/module_consent_dialog/src/main/ets/common/CustomTypes.ets",
+      "components/module_login/src/main/ets/common/Constant.ets",
+      "components/module_login/src/main/ets/model/Index.ets",
+      "components/module_login/src/main/ets/utils/ContextUtils.ets",
+      "components/module_login/src/main/ets/utils/LoginSheetUtils.ets",
+      "components/module_login/src/main/ets/utils/Utils.ets",
+      "components/module_login/src/main/ets/utils/WXApiUtils.ets",
+      "components/module_login/src/main/ets/utils/WXLoginService.ets"
+    ]
+  },
+  "components/module_digital_newspaper/src/main/ets/components/DateSelect.ets": {
+    "upstream": [
+      "components/module_digital_newspaper/src/main/ets/view/DigitalNews.ets"
+    ],
+    "downstream": [
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "components/module_consent_dialog/src/main/ets/common/CustomTypes.ets",
+      "components/module_digital_newspaper/src/main/ets/common/Constant.ets"
+    ]
+  },
+  "components/module_digital_newspaper/src/main/ets/components/NewsSwiper.ets": {
+    "upstream": [
+      "components/module_digital_newspaper/src/main/ets/view/DigitalNews.ets"
+    ],
+    "downstream": [
+      "components/module_digital_newspaper/src/main/ets/common/AreaModel.ets",
+      "components/module_digital_newspaper/src/main/ets/common/BasicDataSource.ets",
+      "components/module_digital_newspaper/src/main/ets/common/Constant.ets",
+      "components/module_digital_newspaper/src/main/ets/model/NewsArea.ets",
+      "components/module_digital_newspaper/src/main/ets/model/NewspaperPage.ets",
+      "components/module_imagepreview/src/main/ets/models/BaseOptions.ets",
+      "components/module_post/src/main/ets/constants/Constants.ets"
+    ]
+  },
+  "components/module_membership/src/main/ets/component/PrivacyCheckHint.ets": {
+    "upstream": [
+      "components/module_membership/src/main/ets/pages/MemberShipPage.ets"
+    ],
+    "downstream": [
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "components/module_membership/src/main/ets/model/Index.ets"
+    ]
+  },
+  "components/module_membership/src/main/ets/util/PopViewUtils.ets": {
+    "upstream": [
+      "components/module_membership/src/main/ets/util/MemberSheetUtils.ets"
+    ],
+    "downstream": [
+      "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets",
+      "components/module_imagepreview/src/main/ets/utils/PromptActionTool.ets"
+    ]
+  },
+  "components/module_membership/src/main/ets/util/MemberStatusUtil.ets": {
+    "upstream": [
+      "commons/lib_account/src/main/ets/utils/MembershipUtils.ets",
+      "components/module_membership/Index.ets",
+      "components/module_membership/src/main/ets/pages/MemberShipPage.ets",
+      "components/module_membership/src/main/ets/viewmodel/MemberShipVM.ets"
+    ],
+    "downstream": [
+      "components/module_membership/src/main/ets/model/Index.ets",
+      "components/module_membership/src/main/ets/util/JWSUtil.ets"
+    ]
+  },
+  "components/module_membership/src/main/ets/util/JWSUtil.ets": {
+    "upstream": [
+      "components/module_membership/src/main/ets/util/MemberStatusUtil.ets"
+    ],
+    "downstream": [
+      "components/module_login/src/main/ets/utils/WXLoginService.ets"
+    ]
+  },
+  "components/module_membership/src/main/ets/viewmodel/MemberShipVM.ets": {
+    "upstream": [
+      "commons/lib_preview_page/oh_modules/module_transition/src/main/ets/utils/WindowUtils.ets",
+      "components/module_app_setting/src/main/ets/models/WindowModel.ets",
+      "components/module_consent_dialog/src/main/ets/common/WindowListener.ets",
+      "components/module_membership/src/main/ets/pages/MemberShipPage.ets",
+      "components/module_personal_info/src/main/ets/common/WindowModel.ets",
+      "components/module_share/src/main/ets/model/ShareConfigModel.ets",
+      "features/business_home/src/main/ets/components/FloatingPublishBtn.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "components/module_membership/src/main/ets/constant/Enum.ets",
+      "components/module_membership/src/main/ets/model/Index.ets",
+      "components/module_membership/src/main/ets/util/MemberStatusUtil.ets"
+    ]
+  },
+  "features/business_home/src/main/ets/utils/NewsScan.ets": {
+    "upstream": [
+      "features/business_home/src/main/ets/pages/HomePage.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/constants/NewsEnum.ets",
+      "commons/lib_common/src/main/ets/models/RouterParams.ets",
+      "commons/lib_common/src/main/ets/utils/ContextUtils.ets",
+      "commons/lib_common/src/main/ets/utils/Logger.ets",
+      "commons/lib_common/src/main/ets/utils/NewsPushUtils.ets",
+      "commons/lib_news_api/src/main/ets/https/BaseNewsService.ets"
+    ]
+  },
+  "features/business_home/src/main/ets/viewmodels/HomeViewModel.ets": {
+    "upstream": [
+      "features/business_home/src/main/ets/pages/HomePage.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/constants/GridRowColSetting.ets",
+      "commons/lib_common/src/main/ets/models/BaseViewModel.ets",
+      "commons/lib_common/src/main/ets/models/RouterParams.ets",
+      "commons/lib_common/src/main/ets/push/Model.ets",
+      "commons/lib_common/src/main/ets/push/PushUtils.ets",
+      "commons/lib_common/src/main/ets/utils/FileUtils.ets",
+      "commons/lib_common/src/main/ets/utils/GlobalUtils.ets",
+      "commons/lib_common/src/main/ets/utils/Logger.ets",
+      "commons/lib_common/src/main/ets/utils/NewsPushUtils.ets",
+      "commons/lib_news_api/src/main/ets/https/BaseNewsService.ets",
+      "commons/lib_news_api/src/main/ets/https/HomeService.ets"
+    ]
+  },
+  "commons/lib_av_details/src/main/ets/views/VideoProgramDetails.ets": {
+    "upstream": [],
+    "downstream": [
+      "commons/lib_av_details/src/main/ets/components/MembershipOverlay.ets",
+      "commons/lib_av_details/src/main/ets/components/VideoAxisList.ets",
+      "commons/lib_av_details/src/main/ets/model/VideoModel.ets",
+      "commons/lib_av_details/src/main/ets/utils/AVSessionUtils.ets",
+      "commons/lib_av_details/src/main/ets/viewmodel/AvViewModel.ets",
+      "commons/lib_av_details/src/main/ets/viewmodel/VideoPipViewModel.ets",
+      "commons/lib_av_details/src/main/ets/viewmodel/VideoViewModel.ets",
+      "commons/lib_common/src/main/ets/constants/CommonConstants.ets",
+      "commons/lib_common/src/main/ets/constants/GridRowColSetting.ets",
+      "commons/lib_common/src/main/ets/constants/RouterMap.ets",
+      "commons/lib_common/src/main/ets/styles/CircleButtonModifier.ets",
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "commons/lib_common/src/main/ets/utils/GlobalUtils.ets",
+      "commons/lib_common/src/main/ets/utils/Logger.ets",
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "commons/lib_news_api/src/main/ets/https/HomeService.ets",
+      "commons/lib_news_api/src/main/ets/observedmodels/AvModel.ets",
+      "components/module_app_setting/src/main/ets/models/FontModel.ets",
+      "components/module_audioplayer/src/main/ets/controller/MediaController.ets",
+      "components/module_swipeplayer/src/main/ets/components/VideoCard.ets",
+      "components/module_swipeplayer/src/main/ets/models/PiPWindowModel.ets",
+      "components/module_swipeplayer/src/main/ets/models/VideoNetworkModel.ets",
+      "components/module_swipeplayer/src/main/ets/type/Index.ets"
+    ]
+  },
+  "commons/lib_av_details/src/main/ets/utils/AVSessionUtils.ets": {
+    "upstream": [
+      "commons/lib_av_details/Index.ets",
+      "commons/lib_av_details/src/main/ets/viewmodel/AudioViewModel.ets",
+      "commons/lib_av_details/src/main/ets/views/VideoProgramDetails.ets",
+      "commons/lib_news_feed_details/src/main/ets/viewmodel/NewsFeedVM.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/Logger.ets",
+      "components/module_audioplayer/src/main/ets/AudioService.ets",
+      "components/module_audioplayer/src/main/ets/constants/Constants.ets",
+      "components/module_audioplayer/src/main/ets/controller/MediaController.ets",
+      "components/module_swipeplayer/src/main/ets/service/VideoPlayService.ets"
+    ]
+  },
+  "commons/lib_news_feed_details/src/main/ets/views/ArticleFeedDetails.ets": {
+    "upstream": [],
+    "downstream": [
+      "commons/lib_common/src/main/ets/constants/CommonConstants.ets",
+      "commons/lib_common/src/main/ets/constants/EventEnum.ets",
+      "commons/lib_common/src/main/ets/constants/NewsEnum.ets",
+      "commons/lib_common/src/main/ets/constants/RouterMap.ets",
+      "commons/lib_common/src/main/ets/dialogs/CommonLoading.ets",
+      "commons/lib_common/src/main/ets/models/BundleInfo.ets",
+      "commons/lib_common/src/main/ets/models/RouterParams.ets",
+      "commons/lib_common/src/main/ets/models/SettingModel.ets",
+      "commons/lib_common/src/main/ets/utils/BasePinchGestureUtils.ets",
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "commons/lib_common/src/main/ets/utils/FormatCount.ets",
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "commons/lib_news_api/src/main/ets/params/response/CommentResponse.ets",
+      "commons/lib_news_api/src/main/ets/params/response/NewsResponse.ets",
+      "commons/lib_news_feed_details/src/main/ets/components/ArticleDetailsFooter.ets",
+      "commons/lib_news_feed_details/src/main/ets/components/NewsContent.ets",
+      "commons/lib_news_feed_details/src/main/ets/components/RecommendArea.ets",
+      "commons/lib_news_feed_details/src/main/ets/model/Model.ets",
+      "commons/lib_news_feed_details/src/main/ets/utils/Utils.ets",
+      "commons/lib_news_feed_details/src/main/ets/viewmodel/FeedBreakPointVM.ets",
+      "commons/lib_news_feed_details/src/main/ets/viewmodel/NewsFeedVM.ets",
+      "commons/lib_preview_page/oh_modules/lib_widget/src/main/ets/components/BaseAgent.ets",
+      "commons/lib_preview_page/oh_modules/lib_widget/src/main/ets/components/BaseShare.ets",
+      "commons/lib_preview_page/oh_modules/lib_widget/src/main/ets/components/NavHeaderBar.ets",
+      "commons/lib_preview_page/oh_modules/module_newsfeed/src/main/ets/views/FeedCard.ets",
+      "commons/lib_preview_page/oh_modules/module_transition/src/main/ets/customtransition/CardLongTakeDelegate.ets",
+      "commons/lib_preview_page/oh_modules/module_transition/src/main/ets/sessions/LongTakeAnimationProperties.ets",
+      "components/module_feedcomment/src/main/ets/components/CommentOperation.ets",
+      "components/module_feedcomment/src/main/ets/views/FeedComment.ets",
+      "components/module_text_reader/src/main/ets/views/TextRead.ets"
+    ]
+  },
+  "commons/lib_news_feed_details/src/main/ets/components/NewsContent.ets": {
+    "upstream": [
+      "commons/lib_news_feed_details/src/main/ets/views/ArticleFeedDetails.ets"
+    ],
+    "downstream": [
+      "commons/lib_account/src/main/ets/utils/MembershipUtils.ets",
+      "commons/lib_common/src/main/ets/constants/RouterMap.ets",
+      "commons/lib_common/src/main/ets/models/SettingModel.ets",
+      "commons/lib_common/src/main/ets/utils/BasePinchGestureUtils.ets",
+      "commons/lib_common/src/main/ets/utils/ContextUtils.ets",
+      "commons/lib_common/src/main/ets/utils/FontPinchGestureUtils.ets",
+      "commons/lib_common/src/main/ets/utils/FormatCount.ets",
+      "commons/lib_common/src/main/ets/utils/Logger.ets",
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "commons/lib_common/src/main/ets/utils/TimeUtils.ets",
+      "commons/lib_news_api/src/main/ets/constants/Constants.ets",
+      "commons/lib_news_feed_details/src/main/ets/utils/Utils.ets",
+      "commons/lib_news_feed_details/src/main/ets/viewmodel/FeedBreakPointVM.ets",
+      "commons/lib_news_feed_details/src/main/ets/viewmodel/NewsFeedVM.ets",
+      "commons/lib_preview_page/oh_modules/lib_widget/src/main/ets/components/BaseAgent.ets",
+      "commons/lib_preview_page/oh_modules/lib_widget/src/main/ets/components/BaseShare.ets",
+      "commons/lib_preview_page/oh_modules/lib_widget/src/main/ets/utils/ShareUtils.ets",
+      "components/module_imagepreview/src/main/ets/models/BaseOptions.ets",
+      "components/module_imagepreview/src/main/ets/models/ImagePreviewOptions.ets",
+      "components/module_imagepreview/src/main/ets/models/PreviewModel.ets",
+      "components/module_imagepreview/src/main/ets/views/ImagePreview.ets",
+      "components/module_share/src/main/ets/common/ShareEnum.ets"
+    ]
+  },
+  "commons/lib_news_feed_details/src/main/ets/viewmodel/NewsFeedVM.ets": {
+    "upstream": [
+      "commons/lib_news_feed_details/src/main/ets/builder/CommentBuilder.ets",
+      "commons/lib_news_feed_details/src/main/ets/components/ArticleDetailsFooter.ets",
+      "commons/lib_news_feed_details/src/main/ets/components/NewsContent.ets",
+      "commons/lib_news_feed_details/src/main/ets/components/RecommendArea.ets",
+      "commons/lib_news_feed_details/src/main/ets/views/ArticleFeedDetails.ets"
+    ],
+    "downstream": [
+      "commons/lib_account/src/main/ets/utils/LoginUtils.ets",
+      "commons/lib_av_details/src/main/ets/utils/AVSessionUtils.ets",
+      "commons/lib_common/src/main/ets/constants/AppConstants.ets",
+      "commons/lib_common/src/main/ets/constants/GridRowColSetting.ets",
+      "commons/lib_common/src/main/ets/dialogs/CommonConfirmDialog.ets",
+      "commons/lib_common/src/main/ets/models/BaseViewModel.ets",
+      "commons/lib_common/src/main/ets/models/BundleInfo.ets",
+      "commons/lib_common/src/main/ets/models/ContinueModel.ets",
+      "commons/lib_common/src/main/ets/models/RouterParams.ets",
+      "commons/lib_common/src/main/ets/utils/ContextUtils.ets",
+      "commons/lib_common/src/main/ets/utils/FileUtils.ets",
+      "commons/lib_common/src/main/ets/utils/Logger.ets",
+      "commons/lib_common/src/main/ets/utils/NewsPushUtils.ets",
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "commons/lib_news_api/src/main/ets/https/BaseNewsService.ets",
+      "commons/lib_news_api/src/main/ets/https/CommentService.ets",
+      "commons/lib_news_api/src/main/ets/https/MineService.ets",
+      "commons/lib_news_api/src/main/ets/params/request/CommonRequest.ets",
+      "commons/lib_news_api/src/main/ets/params/response/CommentResponse.ets",
+      "commons/lib_news_api/src/main/ets/params/response/NewsResponse.ets",
+      "commons/lib_news_feed_details/src/main/ets/model/Model.ets",
+      "commons/lib_news_feed_details/src/main/ets/utils/Utils.ets",
+      "commons/lib_news_feed_details/src/main/ets/viewmodel/FeedBreakPointVM.ets",
+      "commons/lib_preview_page/oh_modules/lib_widget/src/main/ets/utils/ShareUtils.ets",
+      "commons/lib_preview_page/oh_modules/module_transition/src/main/ets/sessions/LongTakeAnimationProperties.ets",
+      "commons/lib_preview_page/oh_modules/module_transition/src/main/ets/utils/LoneTakeAnimationsTransition.ets",
+      "commons/lib_preview_page/oh_modules/module_transition/src/main/ets/utils/LongTakeTransitionParam.ets",
+      "components/module_share/src/main/ets/SharePicker.ets"
+    ]
+  },
+  "commons/lib_common/src/main/ets/push/PushUtils.ets": {
+    "upstream": [
+      "commons/lib_common/Index.ets",
+      "features/business_home/src/main/ets/viewmodels/HomeViewModel.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/push/Model.ets",
+      "commons/lib_common/src/main/ets/utils/Logger.ets"
+    ]
+  },
+  "commons/lib_common/src/main/ets/utils/FileUtils.ets": {
+    "upstream": [
+      "commons/lib_common/Index.ets",
+      "commons/lib_news_feed_details/src/main/ets/viewmodel/NewsFeedVM.ets",
+      "features/business_home/src/main/ets/viewmodels/HomeViewModel.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/Logger.ets",
+      "components/module_articlepost/hvigorfile.ts"
+    ]
+  },
+  "commons/lib_common/src/main/ets/utils/PermissionUtils.ets": {
+    "upstream": [
+      "commons/lib_common/Index.ets",
+      "commons/lib_common/src/main/ets/utils/CalendarUtils.ets",
+      "commons/lib_flex_layout/src/main/ets/viewmodel/FlexLayoutVM.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/models/BundleInfo.ets",
+      "commons/lib_common/src/main/ets/utils/Logger.ets"
+    ]
+  },
+  "commons/lib_common/src/main/ets/utils/AppGalleryUtils.ets": {
+    "upstream": [
+      "commons/lib_common/Index.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/Logger.ets"
+    ]
+  },
+  "commons/lib_common/src/main/ets/utils/BundleUtils.ets": {
+    "upstream": [
+      "commons/lib_common/Index.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/models/BundleInfo.ets",
+      "commons/lib_common/src/main/ets/utils/Logger.ets"
+    ]
+  },
+  "commons/lib_common/src/main/ets/utils/NetworkUtil.ets": {
+    "upstream": [
+      "commons/lib_common/Index.ets",
+      "commons/lib_flex_layout/src/main/ets/viewmodel/NewsContentVM.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/models/NetworkModel.ets",
+      "commons/lib_common/src/main/ets/models/SettingModel.ets",
+      "commons/lib_common/src/main/ets/utils/BreakpointUtils.ets",
+      "commons/lib_common/src/main/ets/utils/EventHubUtils.ets",
+      "commons/lib_common/src/main/ets/utils/Logger.ets"
+    ]
+  },
+  "commons/lib_common/src/main/ets/utils/Logger.ets": {
+    "upstream": [
+      "commons/lib_account/src/main/ets/utils/LoginParam.ets",
+      "commons/lib_account/src/main/ets/utils/MembershipUtils.ets",
+      "commons/lib_av_details/src/main/ets/utils/AVSessionUtils.ets",
+      "commons/lib_av_details/src/main/ets/utils/PipUINodeController.ets",
+      "commons/lib_av_details/src/main/ets/viewmodel/AudioViewModel.ets",
+      "commons/lib_av_details/src/main/ets/viewmodel/VideoPipViewModel.ets",
+      "commons/lib_av_details/src/main/ets/viewmodel/VideoViewModel.ets",
+      "commons/lib_av_details/src/main/ets/views/VideoProgramDetails.ets",
+      "commons/lib_common/Index.ets",
+      "commons/lib_common/src/main/ets/push/PushUtils.ets",
+      "commons/lib_common/src/main/ets/utils/AppGalleryUtils.ets",
+      "commons/lib_common/src/main/ets/utils/BasePinchGestureUtils.ets",
+      "commons/lib_common/src/main/ets/utils/BreakpointUtils.ets",
+      "commons/lib_common/src/main/ets/utils/BundleUtils.ets",
+      "commons/lib_common/src/main/ets/utils/CalendarUtils.ets",
+      "commons/lib_common/src/main/ets/utils/ContextUtils.ets",
+      "commons/lib_common/src/main/ets/utils/FileUtils.ets",
+      "commons/lib_common/src/main/ets/utils/FontPinchGestureUtils.ets",
+      "commons/lib_common/src/main/ets/utils/GlobalUtils.ets",
+      "commons/lib_common/src/main/ets/utils/LanesPinchGestureUtils.ets",
+      "commons/lib_common/src/main/ets/utils/LocationUtils.ets",
+      "commons/lib_common/src/main/ets/utils/MediaUtils.ets",
+      "commons/lib_common/src/main/ets/utils/NetworkUtil.ets",
+      "commons/lib_common/src/main/ets/utils/PermissionUtils.ets",
+      "commons/lib_common/src/main/ets/utils/PopViewUtils.ets",
+      "commons/lib_common/src/main/ets/utils/PreferenceUtils.ets",
+      "commons/lib_common/src/main/ets/utils/ReadRawfile.ets",
+      "commons/lib_common/src/main/ets/utils/RouterUtils.ets",
+      "commons/lib_common/src/main/ets/utils/SystemBarOperation.ets",
+      "commons/lib_common/src/main/ets/utils/TelephoneUtils.ets",
+      "commons/lib_flex_layout/src/main/ets/components/BlockReasonDialog.ets",
+      "commons/lib_flex_layout/src/main/ets/components/ContentFeedbackDialog.ets",
+      "commons/lib_flex_layout/src/main/ets/components/ReportReasonDialog.ets",
+      "commons/lib_flex_layout/src/main/ets/viewmodel/FlexLayoutVM.ets",
+      "commons/lib_news_feed_details/src/main/ets/components/NewsContent.ets",
+      "commons/lib_news_feed_details/src/main/ets/viewmodel/NewsFeedVM.ets",
+      "commons/lib_preview_page/oh_modules/lib_widget/src/main/ets/utils/ShareUtils.ets",
+      "commons/lib_preview_page/oh_modules/module_newsfeed/src/main/ets/components/ArticleTextEllipsis.ets",
+      "commons/lib_preview_page/oh_modules/module_newsfeed/src/main/ets/components/FeedSingleImageSize.ets",
+      "commons/lib_preview_page/oh_modules/module_newsfeed/src/main/ets/viewmodel/ImagePreviewVM.ets",
+      "commons/lib_search/src/main/ets/viewmodels/NewsSearchViewModel.ets",
+      "components/module_feedcomment/src/main/ets/components/CommentCard.ets",
+      "components/module_share/src/main/ets/utils/FileUtils.ets",
+      "features/business_home/src/main/ets/components/FloatingPublishBtn.ets",
+      "features/business_home/src/main/ets/utils/NewsScan.ets",
+      "features/business_home/src/main/ets/viewmodels/HomeViewModel.ets",
+      "features/business_interaction/src/main/ets/viewmodels/PublishPostVM.ets"
+    ],
+    "downstream": []
+  },
+  "commons/lib_common/src/main/ets/utils/LocationUtils.ets": {
+    "upstream": [
+      "commons/lib_common/Index.ets",
+      "commons/lib_flex_layout/src/main/ets/viewmodel/FlexLayoutVM.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/Logger.ets"
+    ]
+  },
+  "commons/lib_common/src/main/ets/utils/CalendarUtils.ets": {
+    "upstream": [
+      "commons/lib_common/Index.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/Logger.ets",
+      "commons/lib_common/src/main/ets/utils/PermissionUtils.ets"
+    ]
+  },
+  "commons/lib_common/src/main/ets/utils/PreferenceUtils.ets": {
+    "upstream": [
+      "commons/lib_common/Index.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/GlobalUtils.ets",
+      "commons/lib_common/src/main/ets/utils/Logger.ets"
+    ]
+  },
+  "commons/lib_common/src/main/ets/utils/MediaUtils.ets": {
+    "upstream": [
+      "commons/lib_common/Index.ets",
+      "features/business_home/src/main/ets/components/UploadCover.ets",
+      "features/business_home/src/main/ets/components/VideoPost.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/models/MediaModel.ets",
+      "commons/lib_common/src/main/ets/utils/Logger.ets",
+      "components/module_articlepost/hvigorfile.ts",
+      "components/module_swipeplayer/src/main/ets/controller/AVPlayerManager.ets"
+    ]
+  },
+  "commons/lib_common/src/main/ets/utils/TelephoneUtils.ets": {
+    "upstream": [
+      "commons/lib_common/Index.ets"
+    ],
+    "downstream": [
+      "commons/lib_common/src/main/ets/utils/Logger.ets"
+    ]
+  },
+  "commons/lib_common/src/main/ets/utils/TimeUtils.ets": {
+    "upstream": [
+      "commons/lib_av_details/src/main/ets/viewmodel/AudioViewModel.ets",
+      "commons/lib_common/Index.ets",
+      "commons/lib_native_components/src/main/ets/builder/ArticleSourceBuilder.ets",
+      "commons/lib_native_components/src/main/ets/builder/AuthorBuilder.ets",
+      "commons/lib_native_components/src/main/ets/components/LeftTextRightImageCard.ets",
+      "commons/lib_news_feed_details/src/main/ets/components/NewsContent.ets",
+      "components/module_feedcomment/src/main/ets/components/CommentCard.ets"
+    ],
+    "downstream": [
+      "commons/lib_news_feed_details/src/main/ets/model/Model.ets"
+    ]
+  },
+  "commons/lib_news_api/src/main/ets/utils/Utils.ets": {
+    "upstream": [
+      "commons/lib_news_api/src/main/ets/httpsmock/ArticleServiceMock.ets",
+      "commons/lib_news_api/src/main/ets/httpsmock/AuthorServiceMock.ets",
+      "commons/lib_news_api/src/main/ets/httpsmock/BaseNewsServiceMock.ets",
+      "commons/lib_news_api/src/main/ets/httpsmock/HomeServiceMock.ets",
+      "commons/lib_news_api/src/main/ets/httpsmock/PostServiceMock.ets",
+      "commons/lib_news_api/src/main/ets/httpsmock/VideoServiceMock.ets"
+    ],
+    "downstream": []
+  },
+  "commons/lib_news_api/src/main/ets/utils/SafeRandomNumer.ets": {
+    "upstream": [
+      "commons/lib_news_api/src/main/ets/httpsmock/MineServiceMock.ets"
+    ],
+    "downstream": []
+  }
+}

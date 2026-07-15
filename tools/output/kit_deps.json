@@ -1,26 +1,46 @@
 {
-  "commons/lib_news_api/src/main/ets/utils/Utils.ets": [
+  "components/module_transition/src/main/ets/sessions/LongTakeAnimationProperties.ets": [
     {
-      "module": "dayjs",
+      "module": "@hw-agconnect/util-log",
       "type": "sdk",
       "symbols": [
-        "default"
-      ]
-    },
-    {
-      "module": "dayjs/plugin/isYesterday",
-      "type": "sdk",
-      "symbols": [
-        "default"
+        "UtilLog"
       ]
     }
   ],
-  "commons/lib_news_api/src/main/ets/utils/SafeRandomNumer.ets": [
+  "components/module_transition/src/main/ets/utils/WindowUtils.ets": [
     {
-      "module": "@kit.CryptoArchitectureKit",
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_transition/src/main/ets/utils/CustomNavigationUtils.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_transition/src/main/ets/utils/LoneTakeAnimationsTransition.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_text_reader/src/main/ets/views/TextRead.ets": [
+    {
+      "module": "@kit.SpeechKit",
       "type": "kit",
       "symbols": [
-        "cryptoFramework"
+        "TextReader"
       ]
     },
     {
@@ -31,196 +51,33 @@
       ]
     }
   ],
-  "commons/lib_common/src/main/ets/utils/BreakpointUtils.ets": [
-    {
-      "module": "@ohos.mediaquery",
-      "type": "sdk",
-      "symbols": [
-        "default"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/utils/FileUtils.ets": [
-    {
-      "module": "@kit.NetworkKit",
-      "type": "kit",
-      "symbols": [
-        "http"
-      ]
-    },
-    {
-      "module": "@kit.CoreFileKit",
-      "type": "kit",
-      "symbols": [
-        "fileUri",
-        "fileIo"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/utils/PermissionUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "abilityAccessCtrl",
-        "bundleManager",
-        "PermissionRequestResult",
-        "Permissions"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/utils/AppGalleryUtils.ets": [
-    {
-      "module": "@kit.AppGalleryKit",
-      "type": "kit",
-      "symbols": [
-        "updateManager"
-      ]
-    },
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/utils/BundleUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common",
-        "bundleManager"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/utils/EventHubUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/utils/NetworkUtil.ets": [
-    {
-      "module": "@kit.NetworkKit",
-      "type": "kit",
-      "symbols": [
-        "connection",
-        "http"
-      ]
-    },
-    {
-      "module": "@kit.NetworkBoostKit",
-      "type": "kit",
-      "symbols": [
-        "netQuality"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/utils/Logger.ets": [
+  "components/module_text_reader/src/main/ets/Common/ParamsTransform.ets": [
     {
       "module": "@hw-agconnect/util-log",
       "type": "sdk",
       "symbols": [
-        "UtilLog",
-        "LogConfig"
+        "UtilLog"
       ]
     }
   ],
-  "commons/lib_common/src/main/ets/utils/LocationUtils.ets": [
+  "components/module_text_reader/src/main/ets/Components/ReadIcon.ets": [
     {
-      "module": "@kit.LocationKit",
+      "module": "@kit.SpeechKit",
       "type": "kit",
       "symbols": [
-        "geoLocationManager"
+        "TextReader",
+        "TextReaderIcon"
       ]
     },
     {
-      "module": "@kit.MapKit",
-      "type": "kit",
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
       "symbols": [
-        "site"
+        "UtilLog"
       ]
     }
   ],
-  "commons/lib_common/src/main/ets/utils/CalendarUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "Permissions"
-      ]
-    },
-    {
-      "module": "@kit.CalendarKit",
-      "type": "kit",
-      "symbols": [
-        "calendarManager"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/utils/PreferenceUtils.ets": [
-    {
-      "module": "@kit.ArkData",
-      "type": "kit",
-      "symbols": [
-        "preferences"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/utils/MediaUtils.ets": [
-    {
-      "module": "@kit.MediaLibraryKit",
-      "type": "kit",
-      "symbols": [
-        "photoAccessHelper"
-      ]
-    },
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    },
-    {
-      "module": "@kit.CoreFileKit",
-      "type": "kit",
-      "symbols": [
-        "fileIo"
-      ]
-    },
-    {
-      "module": "@kit.ImageKit",
-      "type": "kit",
-      "symbols": [
-        "image"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/utils/TelephoneUtils.ets": [
-    {
-      "module": "@kit.TelephonyKit",
-      "type": "kit",
-      "symbols": [
-        "call"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/utils/ContextUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/utils/TimeUtils.ets": [
+  "components/module_newsfeed/src/main/ets/utils/Index.ets": [
     {
       "module": "dayjs",
       "type": "sdk",
@@ -250,201 +107,38 @@
       ]
     }
   ],
-  "commons/lib_common/src/main/ets/models/MediaModel.ets": [
+  "components/module_personal_info/src/main/ets/common/WindowModel.ets": [
     {
-      "module": "@kit.MediaKit",
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_personal_info/src/main/ets/common/ContextUtils.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_personal_info/src/main/ets/components/ChooseAvatar.ets": [
+    {
+      "module": "@kit.ScenarioFusionKit",
       "type": "kit",
       "symbols": [
-        "media"
+        "FunctionalButton",
+        "functionalButtonComponentManager"
       ]
     },
     {
-      "module": "@kit.MediaLibraryKit",
+      "module": "@kit.CoreFileKit",
       "type": "kit",
       "symbols": [
-        "photoAccessHelper"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/models/SettingModel.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "ConfigurationConstant"
-      ]
-    }
-  ],
-  "commons/lib_common/src/main/ets/push/PushUtils.ets": [
-    {
-      "module": "@kit.PushKit",
-      "type": "kit",
-      "symbols": [
-        "pushService"
-      ]
-    }
-  ],
-  "commons/lib_news_feed_details/src/main/ets/viewmodel/NewsFeedVM.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "AbilityConstant",
-        "common"
-      ]
-    },
-    {
-      "module": "@kit.ShareKit",
-      "type": "kit",
-      "symbols": [
-        "harmonyShare",
-        "systemShare"
-      ]
-    },
-    {
-      "module": "@kit.ArkData",
-      "type": "kit",
-      "symbols": [
-        "uniformTypeDescriptor"
-      ]
-    }
-  ],
-  "commons/lib_news_feed_details/src/main/ets/components/NewsContent.ets": [
-    {
-      "module": "@kit.ArkWeb",
-      "type": "kit",
-      "symbols": [
-        "webview"
-      ]
-    }
-  ],
-  "commons/lib_news_feed_details/src/main/ets/views/ArticleFeedDetails.ets": [
-    {
-      "module": "@kit.ArkWeb",
-      "type": "kit",
-      "symbols": [
-        "webview"
-      ]
-    },
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    }
-  ],
-  "commons/lib_account/src/main/ets/services/mockdata/MemberData.ets": [
-    {
-      "module": "@kit.IAPKit",
-      "type": "kit",
-      "symbols": [
-        "iap"
-      ]
-    }
-  ],
-  "commons/lib_av_details/src/main/ets/viewmodel/AudioViewModel.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "AbilityConstant",
-        "common"
-      ]
-    }
-  ],
-  "commons/lib_av_details/src/main/ets/viewmodel/VideoPipViewModel.ets": [
-    {
-      "module": "@kit.AudioKit",
-      "type": "kit",
-      "symbols": [
-        "audio"
-      ]
-    }
-  ],
-  "commons/lib_av_details/src/main/ets/utils/AvRouter.ets": [
-    {
-      "module": "@kit.ArkData",
-      "type": "kit",
-      "symbols": [
-        "ValueType"
-      ]
-    }
-  ],
-  "commons/lib_av_details/src/main/ets/utils/AVSessionUtils.ets": [
-    {
-      "module": "@kit.SpeechKit",
-      "type": "kit",
-      "symbols": [
-        "TextReader"
-      ]
-    }
-  ],
-  "commons/lib_av_details/src/main/ets/views/AudioDetails.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
-      "module": "@kit.ArkData",
-      "type": "kit",
-      "symbols": [
-        "ValueType"
-      ]
-    }
-  ],
-  "commons/lib_av_details/src/main/ets/views/VideoProgramHistory.ets": [
-    {
-      "module": "@kit.ArkData",
-      "type": "kit",
-      "symbols": [
-        "ValueType"
-      ]
-    }
-  ],
-  "commons/lib_av_details/src/main/ets/views/AudioPlayingDetails.ets": [
-    {
-      "module": "@kit.ArkData",
-      "type": "kit",
-      "symbols": [
-        "ValueType"
-      ]
-    }
-  ],
-  "commons/lib_av_details/src/main/ets/views/VideoProgramDetails.ets": [
-    {
-      "module": "@kit.ArkData",
-      "type": "kit",
-      "symbols": [
-        "ValueType"
-      ]
-    },
-    {
-      "module": "@kit.AVSessionKit",
-      "type": "kit",
-      "symbols": [
-        "AVCastPicker"
-      ]
-    }
-  ],
-  "commons/lib_widget/src/main/ets/utils/ShareUtils.ets": [
-    {
-      "module": "@kit.ShareKit",
-      "type": "kit",
-      "symbols": [
-        "harmonyShare"
-      ]
-    }
-  ],
-  "commons/lib_widget/src/main/ets/components/BaseAgent.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
+        "fileIo"
       ]
     },
     {
@@ -455,57 +149,477 @@
       ]
     }
   ],
-  "commons/lib_flex_layout/src/main/ets/viewmodel/FlexLayoutVM.ets": [
+  "components/module_swipeplayer/src/main/ets/views/PageCastControl.ets": [
     {
-      "module": "@kit.AbilityKit",
+      "module": "@kit.AVSessionKit",
       "type": "kit",
       "symbols": [
-        "Permissions"
+        "AVCastPicker"
       ]
     }
   ],
-  "commons/lib_flex_layout/src/main/ets/components/BlockReasonDialog.ets": [
+  "components/module_swipeplayer/src/main/ets/views/LandscapeVideo.ets": [
     {
-      "module": "@kit.AbilityKit",
+      "module": "@kit.AudioKit",
       "type": "kit",
       "symbols": [
-        "common"
+        "AVVolumePanel"
       ]
     }
   ],
-  "commons/lib_native_components/src/main/ets/utils/Modifier.ets": [
+  "components/module_swipeplayer/src/main/ets/controller/VideoCastController.ets": [
     {
-      "module": "@ohos.arkui.modifier",
+      "module": "@kit.CoreFileKit",
+      "type": "kit",
+      "symbols": [
+        "fileIo"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
       "type": "sdk",
       "symbols": [
-        "CommonModifier"
+        "UtilLog"
       ]
     }
   ],
-  "features/business_interaction/src/main/ets/viewmodels/PublishPostVM.ets": [
+  "components/module_swipeplayer/src/main/ets/controller/VideoSessionController.ets": [
     {
       "module": "@kit.AbilityKit",
       "type": "kit",
       "symbols": [
-        "common"
+        "wantAgent"
+      ]
+    },
+    {
+      "module": "@kit.AVSessionKit",
+      "type": "kit",
+      "symbols": [
+        "avSession"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
       ]
     }
   ],
-  "features/business_interaction/src/main/ets/pages/PublishPostPage.ets": [
+  "components/module_swipeplayer/src/main/ets/utils/Util.ets": [
+    {
+      "module": "@kit.CoreFileKit",
+      "type": "kit",
+      "symbols": [
+        "fileIo"
+      ]
+    },
+    {
+      "module": "@kit.SensorServiceKit",
+      "type": "kit",
+      "symbols": [
+        "sensor"
+      ]
+    }
+  ],
+  "components/module_swipeplayer/src/main/ets/utils/VolumeAndBright.ets": [
+    {
+      "module": "@kit.AudioKit",
+      "type": "kit",
+      "symbols": [
+        "audio"
+      ]
+    },
+    {
+      "module": "@ohos.settings",
+      "type": "sdk",
+      "symbols": [
+        "default"
+      ]
+    }
+  ],
+  "components/module_swipeplayer/src/main/ets/utils/Logger.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_swipeplayer/src/main/ets/utils/BackgroundTaskUtils.ets": [
     {
       "module": "@kit.AbilityKit",
       "type": "kit",
       "symbols": [
-        "common"
+        "wantAgent"
+      ]
+    },
+    {
+      "module": "@kit.BackgroundTasksKit",
+      "type": "kit",
+      "symbols": [
+        "backgroundTaskManager"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
       ]
     }
   ],
-  "features/business_home/src/main/ets/viewmodels/HomeViewModel.ets": [
+  "components/module_swipeplayer/src/main/ets/viewmodel/PageCastControlVM.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_swipeplayer/src/main/ets/viewmodel/SwipePlayerModel.ets": [
+    {
+      "module": "@kit.MediaKit",
+      "type": "kit",
+      "symbols": [
+        "media"
+      ]
+    }
+  ],
+  "components/module_swipeplayer/src/main/ets/viewmodel/VideoCardModel.ets": [
+    {
+      "module": "@kit.MediaKit",
+      "type": "kit",
+      "symbols": [
+        "media"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_advertisement/src/main/ets/components/Advertisement.ets": [
+    {
+      "module": "@kit.AdsKit",
+      "type": "kit",
+      "symbols": [
+        "AdComponent",
+        "advertising",
+        "AutoAdComponent"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_advertisement/src/main/ets/utils/OaidUtils.ets": [
     {
       "module": "@kit.AbilityKit",
       "type": "kit",
       "symbols": [
-        "common"
+        "abilityAccessCtrl"
+      ]
+    },
+    {
+      "module": "@kit.AdsKit",
+      "type": "kit",
+      "symbols": [
+        "identifier"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_imagepreview/src/main/ets/components/SwiperMovingPhotoItem.ets": [
+    {
+      "module": "@kit.MediaLibraryKit",
+      "type": "kit",
+      "symbols": [
+        "MovingPhotoView"
+      ]
+    }
+  ],
+  "components/module_imagepreview/src/main/ets/utils/Utils.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_imagepreview/src/main/ets/utils/PromptActionTool.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_imagepreview/src/main/ets/movingPhotoXComp/AvPlayerController.ets": [
+    {
+      "module": "@kit.SensorServiceKit",
+      "type": "kit",
+      "symbols": [
+        "vibrator"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_imagepreview/src/main/ets/viewmodel/MovingPhotoVM.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    },
+    {
+      "module": "@kit.MediaLibraryKit",
+      "type": "kit",
+      "symbols": [
+        "photoAccessHelper"
+      ]
+    }
+  ],
+  "components/module_search/src/main/ets/views/SearchView.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_search/src/main/ets/views/ResultPage.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_search/src/main/ets/common/PopViewUtils.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_search/src/main/ets/common/BasicDataSource.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_search/src/main/ets/components/HistorySearch.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_search/src/main/ets/components/SearchBar.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_search/src/main/ets/viewmodel/SearchViewModel.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/ui-toast",
+      "type": "sdk",
+      "symbols": [
+        "ToastDialog"
+      ]
+    }
+  ],
+  "components/module_channeledit/src/main/ets/components/ChannelsSortEdit.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_audioplayer/src/main/ets/AudioService.ets": [
+    {
+      "module": "@kit.AVSessionKit",
+      "type": "kit",
+      "symbols": [
+        "avSession"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_audioplayer/src/main/ets/utils/AudioUtils.ets": [
+    {
+      "module": "@kit.ImageKit",
+      "type": "kit",
+      "symbols": [
+        "image"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_audioplayer/src/main/ets/utils/BackgroundUtils.ets": [
+    {
+      "module": "@kit.AbilityKit",
+      "type": "kit",
+      "symbols": [
+        "wantAgent"
+      ]
+    },
+    {
+      "module": "@kit.BackgroundTasksKit",
+      "type": "kit",
+      "symbols": [
+        "backgroundTaskManager"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_audioplayer/src/main/ets/utils/Utils.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_audioplayer/src/main/ets/utils/MediaTools.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_audioplayer/src/main/ets/animation/PlayerAnimation.ets": [
+    {
+      "module": "@kit.ArkGraphics2D",
+      "type": "kit",
+      "symbols": [
+        "displaySync"
+      ]
+    }
+  ],
+  "components/module_audioplayer/src/main/ets/viewmodel/AudioViewModel.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets": [
+    {
+      "module": "@kit.MediaKit",
+      "type": "kit",
+      "symbols": [
+        "media"
+      ]
+    },
+    {
+      "module": "@kit.AbilityKit",
+      "type": "kit",
+      "symbols": [
+        "wantAgent"
+      ]
+    },
+    {
+      "module": "@kit.AVSessionKit",
+      "type": "kit",
+      "symbols": [
+        "avSession"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_post/src/main/ets/components/PublishPostComp.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_post/src/main/ets/utils/FileUtils.ets": [
+    {
+      "module": "@kit.CoreFileKit",
+      "type": "kit",
+      "symbols": [
+        "fileUri",
+        "fileIo"
       ]
     },
     {
@@ -516,86 +630,66 @@
       ]
     },
     {
-      "module": "@kit.NotificationKit",
-      "type": "kit",
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
       "symbols": [
-        "notificationManager"
+        "UtilLog"
       ]
     }
   ],
-  "features/business_home/src/main/ets/utils/NewsScan.ets": [
+  "components/module_post/src/main/ets/utils/PermissionUtils.ets": [
     {
       "module": "@kit.AbilityKit",
       "type": "kit",
       "symbols": [
-        "Want"
-      ]
-    },
-    {
-      "module": "@kit.ScanKit",
-      "type": "kit",
-      "symbols": [
-        "scanBarcode",
-        "scanCore"
+        "abilityAccessCtrl",
+        "bundleManager"
       ]
     }
   ],
-  "features/business_home/src/main/ets/components/VideoPost.ets": [
+  "components/module_post/src/main/ets/utils/LocationUtils.ets": [
+    {
+      "module": "@kit.LocationKit",
+      "type": "kit",
+      "symbols": [
+        "geoLocationManager"
+      ]
+    },
+    {
+      "module": "@kit.MapKit",
+      "type": "kit",
+      "symbols": [
+        "site"
+      ]
+    }
+  ],
+  "components/module_post/src/main/ets/utils/MediaUtils.ets": [
     {
       "module": "@kit.MediaLibraryKit",
       "type": "kit",
       "symbols": [
         "photoAccessHelper"
       ]
-    }
-  ],
-  "features/business_home/src/main/ets/components/UploadCover.ets": [
+    },
     {
-      "module": "@kit.MediaLibraryKit",
+      "module": "@kit.MediaKit",
       "type": "kit",
       "symbols": [
-        "photoAccessHelper"
-      ]
-    }
-  ],
-  "features/business_home/src/main/ets/components/FloatingPublishBtn.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    }
-  ],
-  "components/module_articlepost/hvigorfile.ts": [
-    {
-      "module": "node:child_process",
-      "type": "sdk",
-      "symbols": [
-        "exec"
+        "media"
       ]
     },
     {
-      "module": "node:util",
-      "type": "sdk",
-      "symbols": [
-        "default"
-      ]
-    }
-  ],
-  "components/module_membership/src/main/ets/viewmodel/MemberShipVM.ets": [
-    {
-      "module": "@kit.IAPKit",
+      "module": "@kit.CoreFileKit",
       "type": "kit",
       "symbols": [
-        "iap"
+        "fileIo"
       ]
     },
     {
-      "module": "@kit.AbilityKit",
+      "module": "@kit.ArkData",
       "type": "kit",
       "symbols": [
-        "common"
+        "dataSharePredicates"
       ]
     },
     {
@@ -606,39 +700,7 @@
       ]
     }
   ],
-  "components/module_membership/src/main/ets/util/PopViewUtils.ets": [
-    {
-      "module": "@kit.PerformanceAnalysisKit",
-      "type": "kit",
-      "symbols": [
-        "hilog"
-      ]
-    }
-  ],
-  "components/module_membership/src/main/ets/util/MemberSheetUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    }
-  ],
-  "components/module_membership/src/main/ets/util/MemberStatusUtil.ets": [
-    {
-      "module": "@kit.IAPKit",
-      "type": "kit",
-      "symbols": [
-        "iap"
-      ]
-    },
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
+  "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets": [
     {
       "module": "@hw-agconnect/util-log",
       "type": "sdk",
@@ -647,61 +709,16 @@
       ]
     }
   ],
-  "components/module_membership/src/main/ets/util/JWSUtil.ets": [
+  "components/module_consent_dialog/src/main/ets/pages/PrivacyConsentH5Page.ets": [
     {
-      "module": "@kit.PerformanceAnalysisKit",
+      "module": "@kit.ArkWeb",
       "type": "kit",
       "symbols": [
-        "hilog"
+        "webview"
       ]
     }
   ],
-  "components/module_membership/src/main/ets/component/PrivacyCheckHint.ets": [
-    {
-      "module": "@kit.PerformanceAnalysisKit",
-      "type": "kit",
-      "symbols": [
-        "hilog"
-      ]
-    }
-  ],
-  "components/module_membership/src/main/ets/model/Index.ets": [
-    {
-      "module": "@kit.IAPKit",
-      "type": "kit",
-      "symbols": [
-        "iap"
-      ]
-    }
-  ],
-  "components/module_membership/src/main/ets/pages/MemberShipPage.ets": [
-    {
-      "module": "@kit.IAPKit",
-      "type": "kit",
-      "symbols": [
-        "iap"
-      ]
-    },
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    }
-  ],
-  "components/module_digital_newspaper/src/main/ets/components/DateSelect.ets": [
-    {
-      "module": "@hw-agconnect/ui-calendar-picker",
-      "type": "sdk",
-      "symbols": [
-        "DialogType",
-        "TypePicker",
-        "UICalendarPicker"
-      ]
-    }
-  ],
-  "components/module_digital_newspaper/src/main/ets/components/NewsSwiper.ets": [
+  "components/module_consent_dialog/src/main/ets/common/WindowListener.ets": [
     {
       "module": "@hw-agconnect/util-log",
       "type": "sdk",
@@ -710,22 +727,7 @@
       ]
     }
   ],
-  "components/module_login/src/main/ets/viewmodel/AggregatedLoginVM.ets": [
-    {
-      "module": "@tencent/wechat_open_sdk",
-      "type": "sdk",
-      "symbols": [
-        "*"
-      ]
-    },
-    {
-      "module": "@kit.AccountKit",
-      "type": "kit",
-      "symbols": [
-        "authentication",
-        "loginComponentManager"
-      ]
-    },
+  "components/module_flexlayout/src/main/ets/factory/FrameNodeFactory.ets": [
     {
       "module": "@hw-agconnect/util-log",
       "type": "sdk",
@@ -734,7 +736,7 @@
       ]
     }
   ],
-  "components/module_login/src/main/ets/utils/PopViewUtils.ets": [
+  "components/module_flexlayout/src/main/ets/utils/NodeBuilderConfig.ets": [
     {
       "module": "@hw-agconnect/util-log",
       "type": "sdk",
@@ -743,83 +745,7 @@
       ]
     }
   ],
-  "components/module_login/src/main/ets/utils/WXApiUtils.ets": [
-    {
-      "module": "@tencent/wechat_open_sdk",
-      "type": "sdk",
-      "symbols": [
-        "*"
-      ]
-    }
-  ],
-  "components/module_login/src/main/ets/utils/WXLoginService.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "Want"
-      ]
-    },
-    {
-      "module": "@tencent/wechat_open_sdk",
-      "type": "sdk",
-      "symbols": [
-        "WXAPIFactory"
-      ]
-    }
-  ],
-  "components/module_login/src/main/ets/utils/ContextUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_login/src/main/ets/components/AgreePrivacyBox.ets": [
-    {
-      "module": "@kit.AccountKit",
-      "type": "kit",
-      "symbols": [
-        "loginComponentManager"
-      ]
-    },
-    {
-      "module": "@kit.PerformanceAnalysisKit",
-      "type": "kit",
-      "symbols": [
-        "hilog"
-      ]
-    }
-  ],
-  "components/module_login/src/main/ets/components/AggregatedLogin.ets": [
-    {
-      "module": "@kit.AccountKit",
-      "type": "kit",
-      "symbols": [
-        "loginComponentManager",
-        "LoginWithHuaweiIDButton"
-      ]
-    }
-  ],
-  "components/module_login/src/main/ets/model/Index.ets": [
-    {
-      "module": "@tencent/wechat_open_sdk",
-      "type": "sdk",
-      "symbols": [
-        "*"
-      ]
-    }
-  ],
-  "components/module_login/src/main/ets/views/ProtocolWebView.ets": [
+  "components/module_articlepost/src/main/ets/components/EasyEditor.ets": [
     {
       "module": "@kit.ArkWeb",
       "type": "kit",
@@ -828,6 +754,13 @@
       ]
     },
     {
+      "module": "@kit.MediaLibraryKit",
+      "type": "kit",
+      "symbols": [
+        "photoAccessHelper"
+      ]
+    },
+    {
       "module": "@hw-agconnect/util-log",
       "type": "sdk",
       "symbols": [
@@ -835,25 +768,140 @@
       ]
     }
   ],
-  "components/module_share/libs/weibo_open_sdk/Index.ets": [
+  "components/module_feedback/src/main/ets/utils/ValidationUtils.ets": [
+    {
+      "module": "@kit.LocalizationKit",
+      "type": "kit",
+      "symbols": [
+        "i18n"
+      ]
+    }
+  ],
+  "components/module_feedback/src/main/ets/utils/FileUtils.ets": [
+    {
+      "module": "@kit.CoreFileKit",
+      "type": "kit",
+      "symbols": [
+        "fileUri",
+        "fileIo"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_feedback/src/main/ets/utils/PickImageUtils.ets": [
+    {
+      "module": "@kit.MediaLibraryKit",
+      "type": "kit",
+      "symbols": [
+        "photoAccessHelper"
+      ]
+    }
+  ],
+  "components/module_feedback/src/main/ets/utils/ContextUtils.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_feedback/src/main/ets/viewmodels/FeedbackFormVM.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_app_setting/src/main/ets/common/FileUtils.ets": [
+    {
+      "module": "@kit.CoreFileKit",
+      "type": "kit",
+      "symbols": [
+        "fileIo",
+        "storageStatistics"
+      ]
+    },
     {
       "module": "@kit.AbilityKit",
       "type": "kit",
       "symbols": [
-        "common",
-        "Want"
+        "application"
+      ]
+    }
+  ],
+  "components/module_app_setting/src/main/ets/common/AppGalleryUtils.ets": [
+    {
+      "module": "@kit.AppGalleryKit",
+      "type": "kit",
+      "symbols": [
+        "updateManager"
+      ]
+    }
+  ],
+  "components/module_app_setting/src/main/ets/common/Logger.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_app_setting/src/main/ets/common/TelephoneUtils.ets": [
+    {
+      "module": "@kit.TelephonyKit",
+      "type": "kit",
+      "symbols": [
+        "call"
+      ]
+    }
+  ],
+  "components/module_app_setting/src/main/ets/common/ContextUtils.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_app_setting/src/main/ets/viewmodels/SettingAboutVM.ets": [
+    {
+      "module": "@kit.AbilityKit",
+      "type": "kit",
+      "symbols": [
+        "bundleManager"
+      ]
+    }
+  ],
+  "components/module_app_setting/src/main/ets/viewmodels/SettingH5VM.ets": [
+    {
+      "module": "@kit.ArkWeb",
+      "type": "kit",
+      "symbols": [
+        "webview"
+      ]
+    }
+  ],
+  "components/module_app_setting/src/main/ets/viewmodels/SettingVM.ets": [
+    {
+      "module": "@kit.NotificationKit",
+      "type": "kit",
+      "symbols": [
+        "notificationManager"
       ]
     }
   ],
   "components/module_share/src/main/ets/ShareService.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common",
-        "Want"
-      ]
-    },
     {
       "module": "@tencent/wechat_open_sdk",
       "type": "sdk",
@@ -865,7 +913,6 @@
       "module": "@tencent/qq-open-sdk",
       "type": "sdk",
       "symbols": [
-        "IQQOpenApi",
         "QQOpenApiFactory"
       ]
     }
@@ -879,12 +926,37 @@
       ]
     }
   ],
-  "components/module_share/src/main/ets/screenshot/Screenshot.ets": [
+  "components/module_share/src/main/ets/views/ShareView.ets": [
     {
-      "module": "dayjs",
+      "module": "@kit.UIDesignKit",
+      "type": "kit",
+      "symbols": [
+        "HdsNavigation"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
       "type": "sdk",
       "symbols": [
-        "default"
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_share/src/main/ets/model/ShareConfigModel.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_share/src/main/ets/model/WXApiWrap.ets": [
+    {
+      "module": "@tencent/wechat_open_sdk",
+      "type": "sdk",
+      "symbols": [
+        "*"
       ]
     }
   ],
@@ -893,8 +965,7 @@
       "module": "@tencent/qq-open-sdk",
       "type": "sdk",
       "symbols": [
-        "ShareResultType",
-        "ShareData"
+        "ShareResultType"
       ]
     },
     {
@@ -912,20 +983,6 @@
       "symbols": [
         "harmonyShare",
         "systemShare"
-      ]
-    },
-    {
-      "module": "@kit.ArkData",
-      "type": "kit",
-      "symbols": [
-        "uniformTypeDescriptor"
-      ]
-    },
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
       ]
     },
     {
@@ -1006,13 +1063,6 @@
       ]
     },
     {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
       "module": "@hw-agconnect/ui-toast",
       "type": "sdk",
       "symbols": [
@@ -1029,13 +1079,6 @@
   ],
   "components/module_share/src/main/ets/utils/WeiboShareUtils.ets": [
     {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
       "module": "@hw-agconnect/ui-toast",
       "type": "sdk",
       "symbols": [
@@ -1050,41 +1093,12 @@
       ]
     }
   ],
-  "components/module_share/src/main/ets/common/ShareParams.ets": [
+  "components/module_login/src/main/ets/views/ProtocolWebView.ets": [
     {
-      "module": "@tencent/qq-open-sdk",
-      "type": "sdk",
-      "symbols": [
-        "ShareData"
-      ]
-    }
-  ],
-  "components/module_share/src/main/ets/model/ShareConfigModel.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_share/src/main/ets/model/WXApiWrap.ets": [
-    {
-      "module": "@tencent/wechat_open_sdk",
-      "type": "sdk",
-      "symbols": [
-        "*"
-      ]
-    }
-  ],
-  "components/module_share/src/main/ets/views/ShareView.ets": [
-    {
-      "module": "@kit.UIDesignKit",
+      "module": "@kit.ArkWeb",
       "type": "kit",
       "symbols": [
-        "HdsNavigation",
-        "HdsNavigationTitleMode",
-        "HdsNavigationAttribute"
+        "webview"
       ]
     },
     {
@@ -1095,33 +1109,170 @@
       ]
     }
   ],
-  "components/module_app_setting/src/main/ets/viewmodels/SettingAboutVM.ets": [
+  "components/module_login/src/main/ets/components/AgreePrivacyBox.ets": [
     {
-      "module": "@kit.AbilityKit",
+      "module": "@kit.PerformanceAnalysisKit",
       "type": "kit",
       "symbols": [
-        "Want",
-        "bundleManager"
+        "hilog"
       ]
     }
   ],
-  "components/module_app_setting/src/main/ets/viewmodels/SettingH5VM.ets": [
+  "components/module_login/src/main/ets/components/AggregatedLogin.ets": [
     {
-      "module": "@kit.ArkWeb",
+      "module": "@kit.AccountKit",
       "type": "kit",
       "symbols": [
-        "webview"
+        "loginComponentManager",
+        "LoginWithHuaweiIDButton"
       ]
     }
   ],
-  "components/module_app_setting/src/main/ets/viewmodels/SettingVM.ets": [
+  "components/module_login/src/main/ets/utils/PopViewUtils.ets": [
     {
-      "module": "@kit.AbilityKit",
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_login/src/main/ets/utils/WXApiUtils.ets": [
+    {
+      "module": "@tencent/wechat_open_sdk",
+      "type": "sdk",
+      "symbols": [
+        "*"
+      ]
+    }
+  ],
+  "components/module_login/src/main/ets/utils/WXLoginService.ets": [
+    {
+      "module": "@tencent/wechat_open_sdk",
+      "type": "sdk",
+      "symbols": [
+        "WXAPIFactory"
+      ]
+    }
+  ],
+  "components/module_login/src/main/ets/utils/ContextUtils.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_login/src/main/ets/viewmodel/AggregatedLoginVM.ets": [
+    {
+      "module": "@kit.AccountKit",
       "type": "kit",
       "symbols": [
-        "common",
-        "ConfigurationConstant",
-        "EnvironmentCallback"
+        "authentication",
+        "loginComponentManager"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_digital_newspaper/src/main/ets/components/DateSelect.ets": [
+    {
+      "module": "@hw-agconnect/ui-calendar-picker",
+      "type": "sdk",
+      "symbols": [
+        "UICalendarPicker"
+      ]
+    }
+  ],
+  "components/module_digital_newspaper/src/main/ets/components/NewsSwiper.ets": [
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_membership/src/main/ets/component/PrivacyCheckHint.ets": [
+    {
+      "module": "@kit.PerformanceAnalysisKit",
+      "type": "kit",
+      "symbols": [
+        "hilog"
+      ]
+    }
+  ],
+  "components/module_membership/src/main/ets/util/PopViewUtils.ets": [
+    {
+      "module": "@kit.PerformanceAnalysisKit",
+      "type": "kit",
+      "symbols": [
+        "hilog"
+      ]
+    }
+  ],
+  "components/module_membership/src/main/ets/util/MemberStatusUtil.ets": [
+    {
+      "module": "@kit.IAPKit",
+      "type": "kit",
+      "symbols": [
+        "iap"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "components/module_membership/src/main/ets/util/JWSUtil.ets": [
+    {
+      "module": "@kit.PerformanceAnalysisKit",
+      "type": "kit",
+      "symbols": [
+        "hilog"
+      ]
+    }
+  ],
+  "components/module_membership/src/main/ets/viewmodel/MemberShipVM.ets": [
+    {
+      "module": "@kit.IAPKit",
+      "type": "kit",
+      "symbols": [
+        "iap"
+      ]
+    },
+    {
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
+      "symbols": [
+        "UtilLog"
+      ]
+    }
+  ],
+  "features/business_home/src/main/ets/utils/NewsScan.ets": [
+    {
+      "module": "@kit.ScanKit",
+      "type": "kit",
+      "symbols": [
+        "scanBarcode"
+      ]
+    }
+  ],
+  "features/business_home/src/main/ets/viewmodels/HomeViewModel.ets": [
+    {
+      "module": "@kit.ImageKit",
+      "type": "kit",
+      "symbols": [
+        "image"
       ]
     },
     {
@@ -1132,78 +1283,141 @@
       ]
     }
   ],
-  "components/module_app_setting/src/main/ets/constants/LightDarkOptions.ets": [
+  "commons/lib_widget/src/main/ets/components/BaseAgent.ets": [
     {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
+      "module": "@hw-agconnect/util-log",
+      "type": "sdk",
       "symbols": [
-        "ConfigurationConstant"
+        "UtilLog"
       ]
     }
   ],
-  "components/module_app_setting/src/main/ets/common/FileUtils.ets": [
+  "commons/lib_widget/src/main/ets/utils/ShareUtils.ets": [
+    {
+      "module": "@kit.ShareKit",
+      "type": "kit",
+      "symbols": [
+        "harmonyShare"
+      ]
+    }
+  ],
+  "commons/lib_av_details/src/main/ets/views/VideoProgramDetails.ets": [
+    {
+      "module": "@kit.AVSessionKit",
+      "type": "kit",
+      "symbols": [
+        "AVCastPicker"
+      ]
+    }
+  ],
+  "commons/lib_av_details/src/main/ets/utils/AVSessionUtils.ets": [
+    {
+      "module": "@kit.SpeechKit",
+      "type": "kit",
+      "symbols": [
+        "TextReader"
+      ]
+    }
+  ],
+  "commons/lib_news_feed_details/src/main/ets/views/ArticleFeedDetails.ets": [
+    {
+      "module": "@kit.ArkWeb",
+      "type": "kit",
+      "symbols": [
+        "webview"
+      ]
+    }
+  ],
+  "commons/lib_news_feed_details/src/main/ets/components/NewsContent.ets": [
+    {
+      "module": "@kit.ArkWeb",
+      "type": "kit",
+      "symbols": [
+        "webview"
+      ]
+    }
+  ],
+  "commons/lib_news_feed_details/src/main/ets/viewmodel/NewsFeedVM.ets": [
+    {
+      "module": "@kit.ShareKit",
+      "type": "kit",
+      "symbols": [
+        "systemShare"
+      ]
+    }
+  ],
+  "commons/lib_common/src/main/ets/push/PushUtils.ets": [
+    {
+      "module": "@kit.PushKit",
+      "type": "kit",
+      "symbols": [
+        "pushService"
+      ]
+    }
+  ],
+  "commons/lib_common/src/main/ets/utils/FileUtils.ets": [
+    {
+      "module": "@kit.NetworkKit",
+      "type": "kit",
+      "symbols": [
+        "http"
+      ]
+    },
     {
       "module": "@kit.CoreFileKit",
       "type": "kit",
       "symbols": [
-        "fileIo",
-        "storageStatistics"
+        "fileUri",
+        "fileIo"
       ]
-    },
+    }
+  ],
+  "commons/lib_common/src/main/ets/utils/PermissionUtils.ets": [
     {
       "module": "@kit.AbilityKit",
       "type": "kit",
       "symbols": [
-        "application",
-        "common",
-        "Context",
-        "contextConstant"
+        "abilityAccessCtrl",
+        "bundleManager"
       ]
     }
   ],
-  "components/module_app_setting/src/main/ets/common/AppGalleryUtils.ets": [
+  "commons/lib_common/src/main/ets/utils/AppGalleryUtils.ets": [
     {
       "module": "@kit.AppGalleryKit",
       "type": "kit",
       "symbols": [
         "updateManager"
       ]
-    },
+    }
+  ],
+  "commons/lib_common/src/main/ets/utils/BundleUtils.ets": [
     {
       "module": "@kit.AbilityKit",
       "type": "kit",
       "symbols": [
-        "common"
+        "bundleManager"
       ]
     }
   ],
-  "components/module_app_setting/src/main/ets/common/Logger.ets": [
+  "commons/lib_common/src/main/ets/utils/NetworkUtil.ets": [
     {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog",
-        "LogConfig"
-      ]
-    }
-  ],
-  "components/module_app_setting/src/main/ets/common/TelephoneUtils.ets": [
-    {
-      "module": "@kit.TelephonyKit",
+      "module": "@kit.NetworkKit",
       "type": "kit",
       "symbols": [
-        "call"
-      ]
-    }
-  ],
-  "components/module_app_setting/src/main/ets/common/ContextUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
+        "connection",
+        "http"
       ]
     },
+    {
+      "module": "@kit.NetworkBoostKit",
+      "type": "kit",
+      "symbols": [
+        "netQuality"
+      ]
+    }
+  ],
+  "commons/lib_common/src/main/ets/utils/Logger.ets": [
     {
       "module": "@hw-agconnect/util-log",
       "type": "sdk",
@@ -1212,254 +1426,7 @@
       ]
     }
   ],
-  "components/module_app_setting/src/main/ets/views/SettingView.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    }
-  ],
-  "components/module_feedback/src/main/ets/viewmodels/FeedbackFormVM.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_feedback/src/main/ets/utils/ValidationUtils.ets": [
-    {
-      "module": "@kit.LocalizationKit",
-      "type": "kit",
-      "symbols": [
-        "i18n"
-      ]
-    }
-  ],
-  "components/module_feedback/src/main/ets/utils/FileUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common",
-        "contextConstant"
-      ]
-    },
-    {
-      "module": "@kit.CoreFileKit",
-      "type": "kit",
-      "symbols": [
-        "fileUri",
-        "fileIo"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_feedback/src/main/ets/utils/PickImageUtils.ets": [
-    {
-      "module": "@kit.MediaLibraryKit",
-      "type": "kit",
-      "symbols": [
-        "photoAccessHelper"
-      ]
-    }
-  ],
-  "components/module_feedback/src/main/ets/utils/ContextUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_feedback/src/main/ets/http/MockServer.ets": [
-    {
-      "module": "@kit.CoreFileKit",
-      "type": "kit",
-      "symbols": [
-        "fileUri"
-      ]
-    }
-  ],
-  "components/module_feedback/src/main/ets/http/Api.ets": [
-    {
-      "module": "@kit.CoreFileKit",
-      "type": "kit",
-      "symbols": [
-        "fileUri"
-      ]
-    }
-  ],
-  "components/module_articlepost/src/main/ets/components/EasyEditor.ets": [
-    {
-      "module": "@kit.ArkWeb",
-      "type": "kit",
-      "symbols": [
-        "webview"
-      ]
-    },
-    {
-      "module": "@kit.MediaLibraryKit",
-      "type": "kit",
-      "symbols": [
-        "photoAccessHelper"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_flexlayout/src/main/ets/utils/Modifier.ets": [
-    {
-      "module": "@ohos.arkui.modifier",
-      "type": "sdk",
-      "symbols": [
-        "CommonModifier"
-      ]
-    }
-  ],
-  "components/module_flexlayout/src/main/ets/utils/NodeBuilderConfig.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_flexlayout/src/main/ets/factory/FrameNodeFactory.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_consent_dialog/src/main/ets/PrivacyConsentController.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_consent_dialog/src/main/ets/components/PrivacyConsent.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    }
-  ],
-  "components/module_consent_dialog/src/main/ets/common/WindowListener.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_consent_dialog/src/main/ets/pages/PrivacyConsentH5Page.ets": [
-    {
-      "module": "@kit.ArkWeb",
-      "type": "kit",
-      "symbols": [
-        "webview"
-      ]
-    }
-  ],
-  "components/module_post/src/main/ets/constants/Constants.ets": [
-    {
-      "module": "@kit.MediaLibraryKit",
-      "type": "kit",
-      "symbols": [
-        "photoAccessHelper"
-      ]
-    },
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    }
-  ],
-  "components/module_post/src/main/ets/utils/FileUtils.ets": [
-    {
-      "module": "@kit.CoreFileKit",
-      "type": "kit",
-      "symbols": [
-        "fileUri",
-        "fileIo"
-      ]
-    },
-    {
-      "module": "@kit.ImageKit",
-      "type": "kit",
-      "symbols": [
-        "image"
-      ]
-    },
-    {
-      "module": "@kit.MediaLibraryKit",
-      "type": "kit",
-      "symbols": [
-        "photoAccessHelper"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_post/src/main/ets/utils/PermissionUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "abilityAccessCtrl",
-        "bundleManager",
-        "PermissionRequestResult",
-        "Permissions"
-      ]
-    }
-  ],
-  "components/module_post/src/main/ets/utils/LocationUtils.ets": [
+  "commons/lib_common/src/main/ets/utils/LocationUtils.ets": [
     {
       "module": "@kit.LocationKit",
       "type": "kit",
@@ -1475,100 +1442,32 @@
       ]
     }
   ],
-  "components/module_post/src/main/ets/utils/MediaUtils.ets": [
+  "commons/lib_common/src/main/ets/utils/CalendarUtils.ets": [
     {
-      "module": "@kit.MediaLibraryKit",
+      "module": "@kit.CalendarKit",
       "type": "kit",
       "symbols": [
-        "photoAccessHelper"
+        "calendarManager"
       ]
-    },
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    },
-    {
-      "module": "@kit.ImageKit",
-      "type": "kit",
-      "symbols": [
-        "image"
-      ]
-    },
-    {
-      "module": "@kit.CoreFileKit",
-      "type": "kit",
-      "symbols": [
-        "fileIo"
-      ]
-    },
+    }
+  ],
+  "commons/lib_common/src/main/ets/utils/PreferenceUtils.ets": [
     {
       "module": "@kit.ArkData",
       "type": "kit",
       "symbols": [
-        "dataSharePredicates"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
+        "preferences"
       ]
     }
   ],
-  "components/module_post/src/main/ets/components/PublishPostComp.ets": [
+  "commons/lib_common/src/main/ets/utils/MediaUtils.ets": [
     {
-      "module": "@kit.AbilityKit",
+      "module": "@kit.MediaLibraryKit",
       "type": "kit",
       "symbols": [
-        "common",
-        "Permissions"
+        "photoAccessHelper"
       ]
     },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_audioplayer/src/main/ets/AudioService.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
-      "module": "@kit.AVSessionKit",
-      "type": "kit",
-      "symbols": [
-        "avSession"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_audioplayer/src/main/ets/viewmodel/AudioViewModel.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_audioplayer/src/main/ets/viewmodel/MediaViewModel.ets": [
     {
       "module": "@kit.MediaKit",
       "type": "kit",
@@ -1577,704 +1476,30 @@
       ]
     },
     {
-      "module": "@kit.AbilityKit",
+      "module": "@kit.CoreFileKit",
       "type": "kit",
       "symbols": [
-        "common",
-        "wantAgent"
+        "fileIo"
       ]
     },
-    {
-      "module": "@kit.AVSessionKit",
-      "type": "kit",
-      "symbols": [
-        "avSession"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_audioplayer/src/main/ets/animation/PlayerAnimation.ets": [
-    {
-      "module": "@kit.ArkGraphics2D",
-      "type": "kit",
-      "symbols": [
-        "displaySync"
-      ]
-    }
-  ],
-  "components/module_audioplayer/src/main/ets/utils/AudioUtils.ets": [
     {
       "module": "@kit.ImageKit",
       "type": "kit",
       "symbols": [
         "image"
       ]
-    },
+    }
+  ],
+  "commons/lib_common/src/main/ets/utils/TelephoneUtils.ets": [
     {
-      "module": "@kit.AbilityKit",
+      "module": "@kit.TelephonyKit",
       "type": "kit",
       "symbols": [
-        "common"
-      ]
-    },
-    {
-      "module": "@kit.LocalizationKit",
-      "type": "kit",
-      "symbols": [
-        "resourceManager"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
+        "call"
       ]
     }
   ],
-  "components/module_audioplayer/src/main/ets/utils/BackgroundUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "wantAgent",
-        "common"
-      ]
-    },
-    {
-      "module": "@kit.BackgroundTasksKit",
-      "type": "kit",
-      "symbols": [
-        "backgroundTaskManager"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_audioplayer/src/main/ets/utils/Utils.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_audioplayer/src/main/ets/utils/MediaTools.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_audioplayer/src/main/ets/controller/MediaController.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    }
-  ],
-  "components/module_channeledit/src/main/ets/components/ChannelsSortEdit.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_search/src/main/ets/viewmodel/SearchViewModel.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/ui-toast",
-      "type": "sdk",
-      "symbols": [
-        "ToastDialog"
-      ]
-    }
-  ],
-  "components/module_search/src/main/ets/components/HistorySearch.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_search/src/main/ets/components/SearchBar.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_search/src/main/ets/common/PopViewUtils.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_search/src/main/ets/common/BasicDataSource.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_search/src/main/ets/views/SearchView.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_search/src/main/ets/views/ResultPage.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_imagepreview/src/main/ets/viewmodel/PreviewViewModel.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_imagepreview/src/main/ets/viewmodel/MovingPhotoVM.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    },
-    {
-      "module": "@kit.MediaLibraryKit",
-      "type": "kit",
-      "symbols": [
-        "photoAccessHelper"
-      ]
-    }
-  ],
-  "components/module_imagepreview/src/main/ets/movingPhotoXComp/AvPlayerController.ets": [
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    },
-    {
-      "module": "@kit.AudioKit",
-      "type": "kit",
-      "symbols": [
-        "audio"
-      ]
-    },
-    {
-      "module": "@kit.SensorServiceKit",
-      "type": "kit",
-      "symbols": [
-        "vibrator"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_imagepreview/src/main/ets/utils/Utils.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_imagepreview/src/main/ets/utils/PromptActionTool.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_imagepreview/src/main/ets/models/PreviewModel.ets": [
-    {
-      "module": "@kit.MediaLibraryKit",
-      "type": "kit",
-      "symbols": [
-        "photoAccessHelper"
-      ]
-    }
-  ],
-  "components/module_imagepreview/src/main/ets/components/SwiperMovingPhotoItem.ets": [
-    {
-      "module": "@kit.MediaLibraryKit",
-      "type": "kit",
-      "symbols": [
-        "MovingPhotoView",
-        "MovingPhotoViewController"
-      ]
-    }
-  ],
-  "components/module_imagepreview/src/main/ets/components/ImagePreviewComponent.ets": [
-    {
-      "module": "@ohos.arkui.UIContext",
-      "type": "sdk",
-      "symbols": [
-        "default"
-      ]
-    }
-  ],
-  "components/module_advertisement/src/main/ets/utils/OaidUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "abilityAccessCtrl",
-        "PermissionRequestResult"
-      ]
-    },
-    {
-      "module": "@kit.AdsKit",
-      "type": "kit",
-      "symbols": [
-        "identifier"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_advertisement/src/main/ets/components/Advertisement.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
-      "module": "@kit.AdsKit",
-      "type": "kit",
-      "symbols": [
-        "AdComponent",
-        "advertising",
-        "AutoAdComponent"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/viewmodel/VideoPlayerModel.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    },
-    {
-      "module": "@kit.AudioKit",
-      "type": "kit",
-      "symbols": [
-        "audio"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/viewmodel/PageCastControlVM.ets": [
-    {
-      "module": "@kit.AVSessionKit",
-      "type": "kit",
-      "symbols": [
-        "avSession"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/viewmodel/LandscapeVideoVM.ets": [
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    },
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/viewmodel/SwipePlayerModel.ets": [
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/viewmodel/VideoCardModel.ets": [
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    },
-    {
-      "module": "@kit.AVSessionKit",
-      "type": "kit",
-      "symbols": [
-        "avSession"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/utils/Util.ets": [
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    },
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
-      "module": "@kit.AudioKit",
-      "type": "kit",
-      "symbols": [
-        "audio"
-      ]
-    },
-    {
-      "module": "@kit.CoreFileKit",
-      "type": "kit",
-      "symbols": [
-        "fileIo"
-      ]
-    },
-    {
-      "module": "@kit.SensorServiceKit",
-      "type": "kit",
-      "symbols": [
-        "sensor"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/utils/VolumeAndBright.ets": [
-    {
-      "module": "@kit.AudioKit",
-      "type": "kit",
-      "symbols": [
-        "audio"
-      ]
-    },
-    {
-      "module": "@ohos.settings",
-      "type": "sdk",
-      "symbols": [
-        "default"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/utils/Logger.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog",
-        "LogConfig"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/utils/BackgroundTaskUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common",
-        "wantAgent"
-      ]
-    },
-    {
-      "module": "@kit.BackgroundTasksKit",
-      "type": "kit",
-      "symbols": [
-        "backgroundTaskManager"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/controller/AVPlayerManager.ets": [
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/controller/VideoCastController.ets": [
-    {
-      "module": "@kit.AVSessionKit",
-      "type": "kit",
-      "symbols": [
-        "avSession"
-      ]
-    },
-    {
-      "module": "@kit.CoreFileKit",
-      "type": "kit",
-      "symbols": [
-        "fileIo"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/controller/VideoSessionController.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common",
-        "wantAgent"
-      ]
-    },
-    {
-      "module": "@kit.AVSessionKit",
-      "type": "kit",
-      "symbols": [
-        "avSession"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/controller/SwipePlayerController.ets": [
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/controller/AVPlayerController.ets": [
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/controller/VideoCardPlayerController.ets": [
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/components/VideoCard.ets": [
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/components/VideoPlayerView.ets": [
-    {
-      "module": "@kit.MediaKit",
-      "type": "kit",
-      "symbols": [
-        "media"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/views/PageCastControl.ets": [
-    {
-      "module": "@kit.AVSessionKit",
-      "type": "kit",
-      "symbols": [
-        "AVCastPicker"
-      ]
-    }
-  ],
-  "components/module_swipeplayer/src/main/ets/views/LandscapeVideo.ets": [
-    {
-      "module": "@kit.AudioKit",
-      "type": "kit",
-      "symbols": [
-        "AVVolumePanel"
-      ]
-    }
-  ],
-  "components/module_personal_info/src/main/ets/components/ChooseAvatar.ets": [
-    {
-      "module": "@kit.ScenarioFusionKit",
-      "type": "kit",
-      "symbols": [
-        "FunctionalButton",
-        "functionalButtonComponentManager"
-      ]
-    },
-    {
-      "module": "@kit.CoreFileKit",
-      "type": "kit",
-      "symbols": [
-        "fileIo"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_personal_info/src/main/ets/common/WindowModel.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_personal_info/src/main/ets/common/ContextUtils.ets": [
-    {
-      "module": "@kit.AbilityKit",
-      "type": "kit",
-      "symbols": [
-        "common"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_newsfeed/src/main/ets/utils/Index.ets": [
+  "commons/lib_common/src/main/ets/utils/TimeUtils.ets": [
     {
       "module": "dayjs",
       "type": "sdk",
@@ -2304,112 +1529,30 @@
       ]
     }
   ],
-  "components/module_text_reader/src/main/ets/Components/ReadIcon.ets": [
+  "commons/lib_news_api/src/main/ets/utils/Utils.ets": [
     {
-      "module": "@kit.SpeechKit",
-      "type": "kit",
+      "module": "dayjs",
+      "type": "sdk",
       "symbols": [
-        "ReadStateCode",
-        "TextReader",
-        "TextReaderIcon"
+        "default"
       ]
     },
     {
-      "module": "@hw-agconnect/util-log",
+      "module": "dayjs/plugin/isYesterday",
       "type": "sdk",
       "symbols": [
-        "UtilLog"
+        "default"
       ]
     }
   ],
-  "components/module_text_reader/src/main/ets/Common/ParamsTransform.ets": [
+  "commons/lib_news_api/src/main/ets/utils/SafeRandomNumer.ets": [
     {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
+      "module": "@kit.CryptoArchitectureKit",
+      "type": "kit",
       "symbols": [
-        "UtilLog"
+        "cryptoFramework"
       ]
     },
-    {
-      "module": "@kit.SpeechKit",
-      "type": "kit",
-      "symbols": [
-        "TextReader"
-      ]
-    }
-  ],
-  "components/module_text_reader/src/main/ets/Common/Model.ets": [
-    {
-      "module": "@kit.SpeechKit",
-      "type": "kit",
-      "symbols": [
-        "TextReader"
-      ]
-    }
-  ],
-  "components/module_text_reader/src/main/ets/views/TextRead.ets": [
-    {
-      "module": "@kit.SpeechKit",
-      "type": "kit",
-      "symbols": [
-        "ReadStateCode",
-        "TextReader"
-      ]
-    },
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_transition/src/main/ets/customtransition/CardLongTakeDelegate.ets": [
-    {
-      "module": "@kit.ImageKit",
-      "type": "kit",
-      "symbols": [
-        "image"
-      ]
-    }
-  ],
-  "components/module_transition/src/main/ets/utils/WindowUtils.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_transition/src/main/ets/utils/CustomNavigationUtils.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_transition/src/main/ets/utils/SnapShotImage.ets": [
-    {
-      "module": "@kit.ImageKit",
-      "type": "kit",
-      "symbols": [
-        "image"
-      ]
-    }
-  ],
-  "components/module_transition/src/main/ets/utils/LoneTakeAnimationsTransition.ets": [
-    {
-      "module": "@hw-agconnect/util-log",
-      "type": "sdk",
-      "symbols": [
-        "UtilLog"
-      ]
-    }
-  ],
-  "components/module_transition/src/main/ets/sessions/LongTakeAnimationProperties.ets": [
     {
       "module": "@hw-agconnect/util-log",
       "type": "sdk",
