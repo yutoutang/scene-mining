@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.history/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Coverage
+coverage/
+
+# Runtime artifacts
+html-preview/
+html-preview
+event:\ done
+**/__pycache__
+
+**/scenes/**
+**/.claude/**
+**/.pytest_cache/**
+**/template/**
