@@ -22,15 +22,9 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { main as kitMain, DEFAULT_ROOT as KIT_DEFAULT_ROOT } from "./mine_kit_deps.ts";
-import {
-  main as fileMain,
-  DEFAULT_PROJECT as FILE_DEFAULT_PROJECT,
-  DEFAULT_KIT_DEPS as FILE_DEFAULT_KIT_DEPS,
-} from "./mine_file_deps.ts";
+import { main as fileMain } from "./mine_file_deps.ts";
 import {
   main as mergeMain,
-  DEFAULT_KIT_DEPS as MERGE_DEFAULT_KIT_DEPS,
-  DEFAULT_FILE_DEPS as MERGE_DEFAULT_FILE_DEPS,
   DEFAULT_SCENES_ROOT as MERGE_DEFAULT_SCENES_ROOT,
 } from "./merge_scenes.ts";
 import { main as finalizeMain } from "./finalize_results.ts";
@@ -39,14 +33,12 @@ const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(SCRIPT_DIR, "output");
 const DEFAULT_PROJECT = KIT_DEFAULT_ROOT;
 const DEFAULT_TEMPLATE_NAME = "ComprehensiveNews";
-const KIT_OUT = join(OUT_DIR, "kit_deps.json");
-const FILE_OUT = join(OUT_DIR, "file_deps.json");
 
 interface GlobalOpts {
   project: string;
   templateName: string;
   scenesRoot: string;
-  out: string | null;
+  outDir: string;
   usage: string;
   importsOnly: boolean;
   noIndex: boolean;
@@ -54,11 +46,16 @@ interface GlobalOpts {
   verbose: boolean;
 }
 
+/** kit_deps.json + file_deps.json both live in the output dir. */
+const kitOutPath = (o: GlobalOpts) => join(o.outDir, "kit_deps.json");
+const fileOutPath = (o: GlobalOpts) => join(o.outDir, "file_deps.json");
+
 /** Attach the options shared across subcommands. */
 function withCommon(cmd: Command): Command {
   return cmd
-    .option("--project <path>", "HarmonyOS project root", DEFAULT_PROJECT)
+    .option("--project <path>", "HarmonyOS project root to mine", DEFAULT_PROJECT)
     .option("--template-name <name>", "template name (dir segment)", DEFAULT_TEMPLATE_NAME)
+    .option("--out-dir <path>", "output dir for kit_deps.json + file_deps.json", OUT_DIR)
     .option("--scenes-root <path>", "scenes output root", MERGE_DEFAULT_SCENES_ROOT)
     .option("--compact", "compact JSON output", false)
     .option("-v, --verbose", "debug logging", false);
@@ -69,14 +66,14 @@ function optsOf(cmd: Command): Record<string, unknown> {
 }
 
 async function runKit(o: GlobalOpts, extra: string[] = []): Promise<number> {
-  const args = ["--root", o.project, "--out", o.out ?? KIT_OUT, "--usage", o.usage];
+  const args = ["--root", o.project, "--out", kitOutPath(o), "--usage", o.usage];
   if (o.compact) args.push("--compact");
   if (o.verbose) args.push("--verbose");
   return kitMain([...args, ...extra]);
 }
 
 async function runFile(o: GlobalOpts, extra: string[] = []): Promise<number> {
-  const args = ["--project", o.project, "--kit-deps", KIT_OUT, "--out", FILE_OUT];
+  const args = ["--project", o.project, "--kit-deps", kitOutPath(o), "--out", fileOutPath(o)];
   if (o.importsOnly) args.push("--imports-only");
   if (o.noIndex) args.push("--no-index");
   if (o.compact) args.push("--compact");
@@ -87,9 +84,9 @@ async function runFile(o: GlobalOpts, extra: string[] = []): Promise<number> {
 async function runMerge(o: GlobalOpts, extra: string[] = []): Promise<number> {
   const args = [
     "--kit-deps",
-    KIT_OUT,
+    kitOutPath(o),
     "--file-deps",
-    FILE_OUT,
+    fileOutPath(o),
     "--scenes-root",
     o.scenesRoot,
     "--template-name",
@@ -130,7 +127,7 @@ function toGlobalOpts(o: Record<string, unknown>): GlobalOpts {
     project: String(o.project ?? DEFAULT_PROJECT),
     templateName: String(o.templateName ?? DEFAULT_TEMPLATE_NAME),
     scenesRoot: String(o.scenesRoot ?? MERGE_DEFAULT_SCENES_ROOT),
-    out: o.out ? String(o.out) : null,
+    outDir: String(o.outDir ?? OUT_DIR),
     usage: String(o.usage ?? "function"),
     importsOnly: Boolean(o.importsOnly),
     noIndex: Boolean(o.noIndex),
@@ -143,10 +140,25 @@ async function main(a: string[]): Promise<number> {
   const program = new Command();
   program
     .name("scene-mining")
-    .description("Mine HarmonyOS ArkTS kit-driven scenes (unified pipeline CLI).");
+    .description("Mine HarmonyOS ArkTS kit-driven scenes (unified pipeline CLI).")
+    // Shared, top-level options: with no subcommand these drive the full pipeline.
+    .option("--project <path>", "HarmonyOS project root to mine", DEFAULT_PROJECT)
+    .option("--template-name <name>", "template name (dir segment)", DEFAULT_TEMPLATE_NAME)
+    .option("--out-dir <path>", "output dir for kit_deps.json + file_deps.json", OUT_DIR)
+    .option("--scenes-root <path>", "scenes output root", MERGE_DEFAULT_SCENES_ROOT)
+    .option("--usage <mode>", "kit symbol usage filter (function|strict|off)", "function")
+    .option("--imports-only", "file graph: strict import edges only", false)
+    .option("--no-index", "file graph: skip codegraph init/sync", false)
+    .option("--compact", "compact JSON output", false)
+    .option("-v, --verbose", "debug logging", false)
+    .action(async () => {
+      // No subcommand -> run the full deterministic pipeline.
+      const rc = await runAll(toGlobalOpts(optsOf(program)));
+      exit(rc);
+    });
 
-  // Default subcommand: full deterministic pipeline.
-  withCommon(program.command("all", { isDefault: true }))
+  // Explicit alias for the default pipeline.
+  withCommon(program.command("all"))
     .description("Run the full pipeline: kit -> file -> merge.")
     .option("--usage <mode>", "kit symbol usage filter (function|strict|off)", "function")
     .option("--imports-only", "file graph: strict import edges only", false)
@@ -159,7 +171,6 @@ async function main(a: string[]): Promise<number> {
   withCommon(program.command("kit"))
     .description("Stage 1: mine kit/sdk deps per file.")
     .option("--usage <mode>", "symbol usage filter (function|strict|off)", "function")
-    .option("--out <path>", "output JSON path", KIT_OUT)
     .action(async (_arg, cmd) => {
       const rc = await runKit(toGlobalOpts(optsOf(cmd)));
       exit(rc);
