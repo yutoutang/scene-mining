@@ -4,14 +4,26 @@ import { join } from "node:path";
 import { mkdtempSync, mkdirSync, writeFileSync, rmSync, unlinkSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { validateResult, collectScenes, buildResults } from "../finalize_results.ts";
+import type { KitDep } from "../finalize_results.ts";
+
+/** Shortcut: string[] -> KitDep[] with dummy symbols for test brevity. */
+function kd(modules: string[]): KitDep[] {
+  return modules.map((m) => ({
+    module: m,
+    symbols: m.startsWith("@kit.") ? ["TestSym"] : ["UtilLog"],
+  }));
+}
 
 // --- validateResult --------------------------------------------------------
 
 describe("validateResult", () => {
   test("valid result has no errors", () => {
     const [parsed, errors] = validateResult(
-      { requirement: "查询账号登录状态", solution: "使用 @kit.ArkUI kit 实现 登录态持久化 功能" },
-      ["@kit.ArkUI"],
+      {
+        requirement: "查询账号登录状态",
+        solution: "使用 @kit.ArkUI 的 TestSym 接口实现登录态持久化功能",
+      },
+      kd(["@kit.ArkUI"]),
     );
     expect(errors).toEqual([]);
     expect(String(parsed!.solution).startsWith("使用")).toBe(true);
@@ -20,7 +32,7 @@ describe("validateResult", () => {
   test("rejects bad solution format", () => {
     const [, errors] = validateResult(
       { requirement: "x", solution: "用ArkUI做持久化" },
-      ["@kit.ArkUI"],
+      kd(["@kit.ArkUI"]),
     );
     expect(errors.some((e) => e.includes("使用 ... 实现 ... 功能"))).toBe(true);
   });
@@ -42,7 +54,7 @@ describe("validateResult", () => {
   test("solution must name a real kit", () => {
     const [, errors] = validateResult(
       { requirement: "x", solution: "使用 @kit.Fake kit 实现 a 功能" },
-      ["@kit.ArkUI"],
+      kd(["@kit.ArkUI"]),
     );
     expect(errors.some((e) => e.includes("names no kit"))).toBe(true);
   });
@@ -51,6 +63,28 @@ describe("validateResult", () => {
     const [, errors] = validateResult(["requirement"], []);
     expect(errors.length).toBeGreaterThan(0);
     expect(errors[0]).toContain("not a JSON object");
+  });
+
+  test("third-sdk: requires original module name", () => {
+    const [, errors] = validateResult(
+      {
+        requirement: "记录日志",
+        solution: "使用 util-log 的 UtilLog 接口实现日志记录功能",
+      },
+      [{ module: "@hw-agconnect/util-log", symbols: ["UtilLog"] }],
+    );
+    expect(errors.some((e) => e.includes("original module name"))).toBe(true);
+  });
+
+  test("third-sdk: ok with full name + symbol", () => {
+    const [, errors] = validateResult(
+      {
+        requirement: "记录日志",
+        solution: "使用 @hw-agconnect/util-log 的 UtilLog 接口实现日志记录功能",
+      },
+      [{ module: "@hw-agconnect/util-log", symbols: ["UtilLog"] }],
+    );
+    expect(errors).toEqual([]);
   });
 });
 

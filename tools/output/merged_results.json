@@ -1,0 +1,597 @@
+[
+  {
+    "requirement": "释放小艺朗读音频会话并管理播控中心生命周期",
+    "solution": "使用 @kit.SpeechKit 的 TextReader 接口实现语音朗读会话释放功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "视频播放页面支持无线投屏到外部设备",
+    "solution": "使用 @kit.AVSessionKit 的 AVCastPicker 接口实现视频无线投屏功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "获取推送Token并模拟云端推送新闻消息",
+    "solution": "使用 @kit.PushKit 的 pushService 接口实现推送消息接收与发送功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "检测应用版本更新并弹出升级提示对话框",
+    "solution": "使用 @kit.AppGalleryKit 的 updateManager 接口实现应用版本检测与升级功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "获取应用包名称和版本号等基础信息",
+    "solution": "使用 @kit.AbilityKit 的 bundleManager 接口实现应用包信息获取功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "向系统日历添加或移除带提醒的日程事件",
+    "solution": "使用 @kit.CalendarKit 的 calendarManager 接口实现日历日程管理功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "下载网络图片并保存到应用沙箱目录支持base64转换",
+    "solution": "使用 @kit.NetworkKit 的 http 接口和 @kit.CoreFileKit 的 fileIo 接口实现图片下载与沙箱存储功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "获取当前定位并通过逆地理编码查询所在城市信息",
+    "solution": "使用 @kit.LocationKit 的 geoLocationManager 接口和 @kit.MapKit 的 site 接口实现定位与逆地理编码功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "封装统一日志打印工具支持debug/info/warn/error分级输出",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 实现日志分级记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "使用系统选择器选取相册图片或视频并获取视频缩略图",
+    "solution": "使用 @kit.MediaLibraryKit 的 photoAccessHelper 接口实现相册媒体选择功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "监听网络状态变化并在WiFi弱网时自动切换蜂窝数据",
+    "solution": "使用 @kit.NetworkKit 的 connection 接口和 @kit.NetworkBoostKit 的 netQuality 接口实现网络状态监控与弱网优化功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "检查并申请应用运行时权限支持二次弹窗引导设置",
+    "solution": "使用 @kit.AbilityKit 的 abilityAccessCtrl 接口实现运行时权限申请与管理功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "实现轻量级键值对数据持久化存储支持多文件管理",
+    "solution": "使用 @kit.ArkData 的 preferences 接口实现本地键值对持久化存储功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "在应用内直接拨打电话号码",
+    "solution": "使用 @kit.TelephonyKit 的 call 接口实现应用内拨打电话功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "格式化日期时间并展示相对时间如刚刚、昨天和分钟前",
+    "solution": "使用 dayjs 实现日期格式化与相对时间展示功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "生成密码学安全随机数用于加密和标识符场景",
+    "solution": "使用 @kit.CryptoArchitectureKit 的 cryptoFramework 接口实现安全随机数生成功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "提供数组随机打乱、随机ID生成和日期相对时间计算等工具方法",
+    "solution": "使用 dayjs 实现日期格式化和相对时间计算功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "使用WebView渲染富文本新闻内容并支持手势缩放字体",
+    "solution": "使用 @kit.ArkWeb 的 webview 接口实现富文本新闻内容渲染功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "通过系统分享面板和手势分享将新闻内容分享到其他应用",
+    "solution": "使用 @kit.ShareKit 的 systemShare 接口实现新闻内容系统分享功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "在新闻详情页通过WebView展示文章完整内容并支持评论互动",
+    "solution": "使用 @kit.ArkWeb 的 webview 接口实现新闻详情文章展示功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "智能体支持检查及新闻助手功能组件",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现智能体错误日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "通过分享面板和隔空传送手势实现内容分享",
+    "solution": "使用 @kit.ShareKit 的 harmonyShare 接口实现内容分享功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "加载并展示全屏广告和横幅广告，监听广告加载与交互状态",
+    "solution": "使用 @kit.AdsKit 的 AdComponent 接口实现广告展示功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "请求广告追踪权限并获取设备OAID标识符",
+    "solution": "使用 @kit.AbilityKit 的 abilityAccessCtrl 和 @kit.AdsKit 的 identifier 接口实现OAID获取功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "检查应用是否有新版本可用并弹出应用更新弹窗",
+    "solution": "使用 @kit.AppGalleryKit 的 updateManager 接口实现应用版本检查和更新功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "管理全局UI上下文并封装Toast消息提示功能",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现全局上下文管理的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "将文件拷贝到应用沙箱、统计缓存大小并清理缓存",
+    "solution": "使用 @kit.CoreFileKit 的 fileIo 接口实现文件读写和缓存清理功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "封装支持调试、信息、警告和错误多级别的日志打印工具",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现分级日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "通过系统电话服务拨打指定号码",
+    "solution": "使用 @kit.TelephonyKit 的 call 接口实现拨打电话功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "获取应用名称、版本号、图标等Bundle信息并检查版本更新",
+    "solution": "使用 @kit.AbilityKit 的 bundleManager 接口实现应用信息获取功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "在WebView中加载URL或HTML内容展示协议与隐私政策页面",
+    "solution": "使用 @kit.ArkWeb 的 webview 接口实现H5内容加载与展示功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "获取通知开关状态并跳转系统通知设置页，支持夜间模式和字体大小设置",
+    "solution": "使用 @kit.NotificationKit 的 notificationManager 接口实现通知开关管理功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "通过WebView实现富文本编辑器，支持从相册选择图片并插入内容",
+    "solution": "使用 @kit.ArkWeb 的 webview 和 @kit.MediaLibraryKit 的 photoAccessHelper 接口实现富文本编辑功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "创建和销毁AVSession音频会话，支持后台音频播放控制",
+    "solution": "使用 @kit.AVSessionKit 的 avSession 接口实现音频会话管理功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "通过帧同步回调驱动音频播放器封面图片持续旋转动画",
+    "solution": "使用 @kit.ArkGraphics2D 的 displaySync 接口实现封面旋转动画功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "从资源文件和本地路径解码创建音频封面PixelMap图片",
+    "solution": "使用 @kit.ImageKit 的 image 接口实现封面图片解码功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "申请和取消音频播放的后台长时任务，保持后台持续运行",
+    "solution": "使用 @kit.AbilityKit 的 wantAgent 和 @kit.BackgroundTasksKit 的 backgroundTaskManager 接口实现后台音频播放功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "创建、查找和销毁音频播放悬浮子窗口，管理窗口生命周期",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现子窗口管理的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "将应用窗口焦点从子窗口切换回主窗口",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现窗口焦点切换的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "管理音频播放悬浮窗的位置、拖拽移动和播放暂停控制",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现音频悬浮窗控制的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "音频播放器后台管理与媒体会话控制",
+    "solution": "使用 @kit.MediaKit 的 media 接口实现音频播放器创建与控制功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "实现频道拖拽排序与自由编辑管理功能",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现频道编辑页面的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "隐私协议弹窗的创建打开与生命周期管理",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现隐私协议弹窗关闭时的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "监听窗口避让区域与尺寸变化以适配界面布局",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现窗口属性监听异常的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "在隐私协议页面中加载并展示H5链接内容",
+    "solution": "使用 @kit.ArkWeb 的 webview 接口实现H5隐私协议页面加载与展示功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "提供日期选择器以筛选查看不同日期的数字报纸",
+    "solution": "使用 @hw-agconnect/ui-calendar-picker 的 UICalendarPicker 接口实现日期选择与筛选功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "数字报纸页面轮播与新闻区域点击跳转",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现报纸轮播异常的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "全局上下文管理与Toast提示显示工具",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现Toast显示异常的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "将文件保存至应用沙箱缓存目录并支持JSON读写",
+    "solution": "使用 @kit.CoreFileKit 的 fileUri 接口实现文件缓存读写与JSON序列化功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "从系统相册中选择多张图片用于反馈提交",
+    "solution": "使用 @kit.MediaLibraryKit 的 photoAccessHelper 接口实现相册图片选择功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "校验用户输入的手机号与邮箱格式是否合法",
+    "solution": "使用 @kit.LocalizationKit 的 i18n 接口实现手机号格式校验功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "反馈表单字段校验与数据提交视图管理",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现反馈表单操作的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "根据布局描述动态生成FrameNode节点树",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现FrameNode创建异常的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "动态布局组件的卡片注册与获取管理",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现卡片查找失败的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "在图片预览组件中展示和播放动态照片",
+    "solution": "使用 @kit.MediaLibraryKit 的 MovingPhotoView 接口实现动态照片展示与播放功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "动态照片视频播放时提供触觉震动反馈",
+    "solution": "使用 @kit.SensorServiceKit 的 vibrator 接口实现视频播放震动反馈功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "自定义弹窗的打开关闭与状态栏颜色管理",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现弹窗操作异常的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "图片预览中获取组件位置与尺寸信息",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现组件信息获取异常的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "从沙箱路径加载动态照片对象以播放实况照片",
+    "solution": "使用 @kit.MediaLibraryKit 的 photoAccessHelper 接口实现动态照片对象加载功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "通过华为账号实现一键免密登录功能",
+    "solution": "使用 @kit.AccountKit 的 loginComponentManager 接口实现华为账号一键登录功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "展示隐私协议勾选框，并在用户勾选状态变化时通过 hilog 记录日志",
+    "solution": "使用 @kit.PerformanceAnalysisKit 的 hilog 接口实现隐私协议勾选状态日志记录功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "提供全局 UIContext 与 Context 管理，支持带错误日志记录的 Toast 提示",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现上下文管理与 Toast 错误日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "提供全局弹窗和半模态弹窗的统一打开与关闭管理能力",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现弹窗管理日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "实现微信开放 SDK 的请求与响应事件回调处理，管理微信消息分发",
+    "solution": "使用 @tencent/wechat_open_sdk 的 * 接口实现微信消息事件回调处理功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "封装微信登录服务，提供微信 SDK 初始化、登录授权和 Want 处理",
+    "solution": "使用 @tencent/@tencent/wechat_open_sdk 的 WXAPIFactory 接口实现微信登录与授权功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "实现聚合登录功能，支持华为账号认证、手机号验证码登录和多种第三方登录方式",
+    "solution": "使用 @kit.AccountKit 的 authentication 接口实现华为账号登录与身份认证功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "使用 WebView 加载和展示用户服务协议与隐私政策等网页内容",
+    "solution": "使用 @kit.ArkWeb 的 webview 接口实现协议页面 WebView 加载展示功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "展示会员服务协议勾选提醒弹窗，引导用户先阅读并勾选协议",
+    "solution": "使用 @kit.PerformanceAnalysisKit 的 hilog 接口实现协议勾选提醒日志记录功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "解析 JWS 令牌的 Payload，提取订阅状态等会员购买信息",
+    "solution": "使用 @kit.PerformanceAnalysisKit 的 hilog 接口实现 JWS 解析错误日志记录功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "解析 IAP 购买凭证和订阅状态，获取会员最新订阅与续费信息",
+    "solution": "使用 @kit.IAPKit 的 iap 接口实现应用内购买订阅状态查询功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "提供全局弹窗和半模态弹窗的统一管理能力，支持打开与关闭操作",
+    "solution": "使用 @kit.PerformanceAnalysisKit 的 hilog 接口实现弹窗管理日志记录功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "管理会员状态，查询 IAP 商品信息、购买记录和自动续费状态",
+    "solution": "使用 @kit.IAPKit 的 iap 接口实现会员商品查询与购买状态管理功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "基于 dayjs 实现新闻资讯的相对时间、今日和昨日等日期格式化展示",
+    "solution": "使用 dayjs 的 relativeTime 和 isToday 插件实现新闻资讯时间格式化功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "提供全局 UIContext 与 Context 管理，支持带错误日志的 Toast 提示功能",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现个人中心上下文管理与日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "监听并获取窗口底部安全区域高度，适配导航指示器避让区域",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现窗口避让区域监听日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "使用系统场景融合按钮拉起头像选择器，支持头像展示与文件保存",
+    "solution": "使用 @kit.ScenarioFusionKit 的 FunctionalButton 接口实现系统头像选择功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "实现图文和视频内容的发布功能，支持媒体选择、位置定位和话题添加",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现发布帖子日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "处理文件 URI 复制到沙箱，支持大图片压缩和图片格式转换",
+    "solution": "使用 @kit.CoreFileKit 的 fileUri 和 fileIo 接口实现文件沙箱复制与图片压缩功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "获取设备当前地理位置，并通过逆地理编码解析所在城市信息",
+    "solution": "使用 @kit.LocationKit 的 geoLocationManager 接口和 @kit.MapKit 的 site 接口实现定位与逆地理编码功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "通过系统 PhotoViewPicker 选择图片和视频，支持动图处理和视频信息提取",
+    "solution": "使用 @kit.MediaLibraryKit 的 photoAccessHelper 接口实现相册媒体选择与处理功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "检查应用权限授权状态并请求用户授予权限",
+    "solution": "使用 @kit.AbilityKit 的 abilityAccessCtrl 接口实现权限检查和申请功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "实现列表组件懒加载的数据源管理",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现数据源变更监听日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "管理搜索模块的全局自定义弹窗打开和关闭",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现弹窗操作的错误日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "展示搜索历史词条并支持折叠展开和删除",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现历史词溢出的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "提供搜索输入框支持搜索建议和结果提交",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现搜索框编辑状态的错误日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "管理搜索页面的搜索词、建议列表和结果数据状态",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现搜索业务逻辑的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "展示搜索结果页包含历史、热门和联想搜索",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现搜索结果页的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "提供搜索入口页面展示猜你想搜和热搜内容",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现搜索入口页的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "拉起分享面板协调各平台分享操作",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现分享选择器的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "初始化微信和QQ开放平台分享服务实例",
+    "solution": "使用 @tencent/wechat_open_sdk 的 WXAPIFactory 接口实现微信和QQ分享SDK初始化和实例管理功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "管理分享面板的窗口避让区域和布局配置",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现分享配置模型的日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "封装微信SDK请求和响应回调事件处理",
+    "solution": "使用 @tencent/wechat_open_sdk 的 * 接口实现微信API事件回调注册和分发功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "下载网络图片并保存到沙箱路径供分享使用",
+    "solution": "使用 @kit.NetworkKit 的 http 接口实现网络图片下载和沙箱存储功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "管理分享模块全局自定义弹窗的打开和关闭",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现分享弹窗操作的错误日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "实现将新闻内容分享到QQ好友和QQ空间",
+    "solution": "使用 @tencent/qq-open-sdk 的 ShareResultType 接口实现QQ平台分享功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "调用系统分享面板将文本和图片分享到其他应用",
+    "solution": "使用 @kit.ShareKit 的 harmonyShare 接口实现系统分享功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "实现将新闻内容分享到微信好友和朋友圈",
+    "solution": "使用 @tencent/wechat_open_sdk 的 * 接口实现微信平台分享功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "实现将新闻内容分享到微博平台",
+    "solution": "使用 @hw-agconnect/ui-toast 的 ToastDialog 接口实现微博分享结果提示功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "展示统一分享和海报分享面板供用户选择分享方式",
+    "solution": "使用 @kit.UIDesignKit 的 HdsNavigation 接口实现分享页面导航栏功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "控制视频投播到外部设备并同步播放状态",
+    "solution": "使用 @kit.CoreFileKit 的 fileIo 接口实现投播视频文件读写功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "创建视频播放的媒体会话播控中心",
+    "solution": "使用 @kit.AbilityKit 的 wantAgent 接口和 @kit.AVSessionKit 的 avSession 接口实现视频播控中心功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "创建音视频播放的长时间后台运行任务",
+    "solution": "使用 @kit.AbilityKit 的 wantAgent 接口和 @kit.BackgroundTasksKit 的 backgroundTaskManager 接口实现后台播放保活功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "为刷卡播放器模块提供统一日志打印能力",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现模块统一日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "提供视频播放器通用工具方法和传感器操作",
+    "solution": "使用 @kit.CoreFileKit 的 fileIo 接口和 @kit.SensorServiceKit 的 sensor 接口实现播放器工具功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "控制视频播放时的系统音量和亮度调节",
+    "solution": "使用 @kit.AudioKit 的 audio 接口实现视频播放音量调节功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "管理视频投屏控制界面的状态与数据",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现投屏控制日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "管理滑动视频播放器的初始化和播放状态",
+    "solution": "使用 @kit.MediaKit 的 media 接口实现视频播放器创建与管理功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "管理视频卡片播放器的创建和播放状态",
+    "solution": "使用 @kit.MediaKit 的 media 接口实现视频卡片播放功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "横屏视频播放界面及音量面板展示",
+    "solution": "使用 @kit.AudioKit 的 AVVolumePanel 接口实现横屏视频音量调节面板功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "视频投屏设备选择与控制界面",
+    "solution": "使用 @kit.AVSessionKit 的 AVCastPicker 接口实现投屏设备选择功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "转换文本朗读所需的阅读参数信息",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现参数转换日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "提供文本朗读入口图标及播放状态展示",
+    "solution": "使用 @kit.SpeechKit 的 TextReader 接口实现文本朗读图标功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "提供文本内容朗读的完整界面",
+    "solution": "使用 @kit.SpeechKit 的 TextReader 接口实现文本朗读播放功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "管理页面一镜到底转场动画的属性状态",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现转场动画日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "实现页面导航时的一镜到底转场截图",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现导航转场日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "初始化一镜到底转场动画和截图缓存",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现一镜到底转场日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "获取窗口尺寸和避让区域等窗口信息",
+    "solution": "使用 @hw-agconnect/util-log 的 UtilLog 接口实现窗口工具日志记录功能",
+    "type": "third-sdk"
+  },
+  {
+    "requirement": "扫描二维码识别文章并跳转到内容页",
+    "solution": "使用 @kit.ScanKit 的 scanBarcode 接口实现扫码识别新闻内容功能",
+    "type": "os-sdk"
+  },
+  {
+    "requirement": "首页图片预加载与推送通知管理",
+    "solution": "使用 @kit.ImageKit 的 image 接口和 @kit.NotificationKit 的 notificationManager 接口实现首页图片预加载与推送通知功能",
+    "type": "os-sdk"
+  }
+]

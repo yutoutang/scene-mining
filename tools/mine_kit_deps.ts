@@ -184,14 +184,20 @@ const IGNORE_MODULES: ReadonlySet<string> = new Set([
   "@ohos/axios",
 ]);
 
-type DepType = "kit" | "sdk";
+type DepType = "os-sdk" | "third-sdk";
 
-/** Return `'kit'` / `'sdk'` for an external dep, else `null` (local). */
+/**
+ * Classify an imported module.
+ *
+ *  - `os-sdk`     = HarmonyOS system kit  (``@kit.*``)
+ *  - `third-sdk`  = third-party / external lib (everything else)
+ *  - `null`        = local / ignored / relative
+ */
 function classify(module: string, localNames: ReadonlySet<string>): DepType | null {
   if (!module || localNames.has(module) || module.startsWith(".")) return null;
   if (IGNORE_MODULES.has(module)) return null;
-  if (module.startsWith("@kit.")) return "kit";
-  return "sdk";
+  if (module.startsWith("@kit.")) return "os-sdk";
+  return "third-sdk";
 }
 
 // --- aggregation -----------------------------------------------------------
@@ -614,10 +620,10 @@ async function analyzeFile(
 interface BuildStats {
   files_scanned: number;
   files_with_deps: number;
-  kit_modules: number;
-  kit_edges: number;
-  sdk_modules: number;
-  sdk_edges: number;
+  os_modules: number;
+  os_edges: number;
+  third_modules: number;
+  third_edges: number;
 }
 
 /**
@@ -632,10 +638,9 @@ async function buildResult(
 ): Promise<[Record<string, AnalyzedRow[]>, BuildStats]> {
   const result: Record<string, AnalyzedRow[]> = {};
   let scanned = 0;
-  let kitEdges = 0;
-  let sdkEdges = 0;
-  const kitModules = new Set<string>();
-  const sdkModules = new Set<string>();
+  let osEdges = 0, thirdEdges = 0;
+  const osModules = new Set<string>();
+  const thirdModules = new Set<string>();
 
   for (const path of iterSourceFiles(root, excludeDirs)) {
     scanned++;
@@ -644,12 +649,12 @@ async function buildResult(
     const rel = relative(root, path).split(sep).join("/");
     result[rel] = rows;
     for (const row of rows) {
-      if (row.type === "kit") {
-        kitEdges++;
-        kitModules.add(row.module);
+      if (row.type === "os-sdk") {
+        osEdges++;
+        osModules.add(row.module);
       } else {
-        sdkEdges++;
-        sdkModules.add(row.module);
+        thirdEdges++;
+        thirdModules.add(row.module);
       }
     }
   }
@@ -657,10 +662,10 @@ async function buildResult(
   const stats: BuildStats = {
     files_scanned: scanned,
     files_with_deps: Object.keys(result).length,
-    kit_modules: kitModules.size,
-    kit_edges: kitEdges,
-    sdk_modules: sdkModules.size,
-    sdk_edges: sdkEdges,
+    os_modules: osModules.size,
+    os_edges: osEdges,
+    third_modules: thirdModules.size,
+    third_edges: thirdEdges,
   };
   return [result, stats];
 }
@@ -669,11 +674,9 @@ async function buildResult(
 function printSummary(out: string, stats: BuildStats): void {
   console.log(
     `Scanned ${stats.files_scanned} files; ` +
-      `${stats.files_with_deps} have kit/sdk deps.\n` +
-      `Distinct kit modules: ${stats.kit_modules} ` +
-      `(${stats.kit_edges} edges). ` +
-      `Distinct sdk modules: ${stats.sdk_modules} ` +
-      `(${stats.sdk_edges} edges).\n` +
+      `${stats.files_with_deps} have deps.\n` +
+      `OS kits: ${stats.os_modules} modules (${stats.os_edges} edges). ` +
+      `Third-party SDKs: ${stats.third_modules} modules (${stats.third_edges} edges).\n` +
       `Wrote ${out}`,
   );
 }

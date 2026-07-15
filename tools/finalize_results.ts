@@ -27,7 +27,8 @@ const DEFAULT_OUT_NAME = "results.json";
 
 const MAX_LEN = 100;
 // solution must read: 使用 <kit...> 实现 <feature...> 功能
-const SOLUTION_RE = /^使用 .+ 实现 .+ 功能$/u;
+// Spaces are flexible -- agents may write "实现X" or "实现 X".
+const SOLUTION_RE = /^使用.+实现.+功能$/u;
 
 interface KitDep {
   module: string;
@@ -43,7 +44,7 @@ interface ResultObj {
 /** [parsed | null, error[]]; parsed is the object when structurally an object. */
 function validateResult(
   obj: unknown,
-  kitList: readonly string[],
+  kitDeps: readonly KitDep[],
 ): [ResultObj | null, string[]] {
   const errors: string[] = [];
   if (obj === null || typeof obj !== "object" || Array.isArray(obj)) {
@@ -65,8 +66,52 @@ function validateResult(
   const solution = typeof parsed.solution === "string" ? parsed.solution : "";
   if (!SOLUTION_RE.test(solution)) {
     errors.push('solution must match "使用 ... 实现 ... 功能"');
-  } else if (!kitList.some((k) => solution.includes(k))) {
-    errors.push("solution names no kit from the file's kit_deps");
+  } else {
+    const kitList = kitDeps.map((d) => d.module);
+    const realKits = kitList.filter((k) => k.startsWith("@kit."));
+    if (realKits.length > 0 && !realKits.some((k) => {
+      // Match both "@kit.XxxKit" and bare "XxxKit" (agents vary in style).
+      const short = k.slice("@kit.".length);
+      return solution.includes(k) || solution.includes(short);
+    })) {
+      errors.push("solution names no kit from the file's kit_deps");
+    }
+
+    // --- third-sdk check: must use original module name + symbol ---------
+    for (const dep of kitDeps) {
+      const mod = dep.module;
+      if (mod.startsWith("@kit.")) continue; // os-sdk checked above
+      const syms = Array.isArray(dep.symbols) ? dep.symbols : [];
+      const isKeywordSym = syms.length === 0 || syms.every((s) => s === "default" || s === "*");
+      // Sub-module path (e.g. dayjs/plugin/relativeTime), NOT scoped name (@scope/pkg).
+      const isSubModule = mod.includes("/") && !mod.startsWith("@");
+
+      // Extract the short suffix (e.g., "util-log" from "@hw-agconnect/util-log")
+      const lastSlash = mod.lastIndexOf("/");
+      const short = lastSlash >= 0 ? mod.slice(lastSlash + 1) : mod;
+      const mentionsShort = solution.includes(short);
+      const mentionsFull = solution.includes(mod);
+
+      if (mentionsShort && !mentionsFull) {
+        if (isSubModule) {
+          // Sub-modules (dayjs/plugin/relativeTime): short name OK.
+          // But ensure the root package is also present.
+          const root = mod.slice(0, mod.indexOf("/"));
+          if (!solution.includes(root)) {
+            errors.push(`solution must mention "${root}" (parent of "${mod}")`);
+          }
+        } else {
+          // Top-level module (e.g., util-log): require full original name.
+          errors.push(`solution must use original module name "${mod}", not "${short}"`);
+        }
+      }
+      if (mentionsFull && !isKeywordSym) {
+        const symNamed = syms.some((s) => solution.includes(s));
+        if (!symNamed) {
+          errors.push(`solution must name a symbol from "${mod}" (e.g. ${syms[0] || "?"})`);
+        }
+      }
+    }
   }
 
   return [parsed, errors];
@@ -75,7 +120,7 @@ function validateResult(
 interface Scene {
   scene_id: string;
   file: string;
-  kit_modules: string[];
+  kit_deps: KitDep[];
   result: ResultObj | null;
   valid: boolean;
   errors: string[];
@@ -120,16 +165,14 @@ async function collectScenes(templateDir: string): Promise<Scene[]> {
     const dirEntries = readdirSync(dir);
     const dataPath = sceneDataFile(dir, dirEntries);
     let file = "";
-    let kitModules: string[] = [];
+    let kitDeps: KitDep[] = [];
     if (dataPath) {
       const data = (await readJsonMaybe(dataPath)) as
         | { file?: string; kit_deps?: KitDep[] }
         | null;
       if (data) {
         file = typeof data.file === "string" ? data.file : "";
-        kitModules = Array.isArray(data.kit_deps)
-          ? data.kit_deps.map((d) => d.module).filter((m): m is string => typeof m === "string")
-          : [];
+        kitDeps = Array.isArray(data.kit_deps) ? data.kit_deps : [];
       }
     }
 
@@ -140,7 +183,7 @@ async function collectScenes(templateDir: string): Promise<Scene[]> {
       errors.push("result.json is missing");
     } else {
       const raw = await readJsonMaybe(resultPath);
-      const [parsed, errs] = validateResult(raw, kitModules);
+      const [parsed, errs] = validateResult(raw, kitDeps);
       result = parsed;
       errors = errs;
     }
@@ -148,7 +191,7 @@ async function collectScenes(templateDir: string): Promise<Scene[]> {
     scenes.push({
       scene_id: sceneId,
       file,
-      kit_modules: kitModules,
+      kit_deps: kitDeps,
       result,
       valid: errors.length === 0,
       errors,

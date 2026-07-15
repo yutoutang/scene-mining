@@ -28,6 +28,7 @@ import {
   DEFAULT_SCENES_ROOT as MERGE_DEFAULT_SCENES_ROOT,
 } from "./merge_scenes.ts";
 import { main as finalizeMain } from "./finalize_results.ts";
+import { main as resultsMain } from "./merge_results.ts";
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const OUT_DIR = join(SCRIPT_DIR, "output");
@@ -199,7 +200,20 @@ async function main(a: string[]): Promise<number> {
       exit(rc);
     });
 
-  program.parse(a, { from: "user" });
+  withCommon(program.command("results"))
+    .description("Merge all result.json into a flat JSON array -> output/merged_results.json.")
+    .action(async (_arg, cmd) => {
+      const o = toGlobalOpts(optsOf(cmd));
+      const rc = await resultsMain([
+        "--scenes-root",
+        o.scenesRoot,
+        "--template-name",
+        o.templateName,
+      ]);
+      exit(rc);
+    });
+
+  program.parse(); // uses process.argv, strips exec + script for us
   return 0;
 }
 

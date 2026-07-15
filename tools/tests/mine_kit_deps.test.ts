@@ -80,11 +80,12 @@ describe("parseImports", () => {
 
 describe("classify", () => {
   test.each([
-    ["@kit.MediaKit", "kit"],
-    ["@kit.MediaLibraryKit", "kit"],
-    ["@hw-agconnect/util-log", "sdk"],
-    ["@tencent/wechat_open_sdk", "sdk"],
-    ["@some/external-pkg", "sdk"],
+    ["@kit.MediaKit", "os-sdk"],
+    ["@kit.MediaLibraryKit", "os-sdk"],
+    ["@hw-agconnect/util-log", "third-sdk"],
+    ["@tencent/wechat_open_sdk", "third-sdk"],
+    ["@some/external-pkg", "third-sdk"],
+    ["dayjs", "third-sdk"],
     ["lib_common", null],
     ["module_login", null],
     ["./Logger", null],
@@ -223,7 +224,7 @@ describe("integration", () => {
       local,
       { usageMode: "off", annotate: false, wasmPath: DEFAULT_WASM },
     );
-    expect(fnStats.kit_edges).toBeLessThan(offStats.kit_edges);
+    expect(fnStats.os_edges).toBeLessThan(offStats.os_edges);
     expect(offStats.files_with_deps).toBeGreaterThan(0);
   });
 });
