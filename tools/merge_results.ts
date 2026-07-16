@@ -18,7 +18,7 @@
  * skipped with a warning to stderr.
  */
 import { readFile, writeFile } from "node:fs/promises";
-import { readdirSync, existsSync, statSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync, statSync, writeFileSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { argv, exit } from "node:process";
@@ -108,25 +108,48 @@ async function mergeResults(
 
 // --- CLI -------------------------------------------------------------------
 
+const STATUS_TSV = join(SCRIPT_DIR, "output", "sweep_status.tsv");
+
 async function main(a: string[]): Promise<number> {
   const program = new Command();
   program
     .description("Merge all scene result.json files into one flat JSON array.")
     .option("--scenes-root <path>", "scenes root", DEFAULT_SCENES_ROOT)
-    .option("--template-name <name>", "template name", DEFAULT_TEMPLATE)
+    .option("--template-name <name>", "template name (ignored when --all)", DEFAULT_TEMPLATE)
     .option("--out <path>", "output JSON path", DEFAULT_OUT)
+    .option("--all", "merge ALL templates from sweep_status.tsv", false)
+    .option("--status-tsv <path>", "sweep status tsv for --all", STATUS_TSV)
     .option("--compact", "compact JSON output", false);
   program.parse(a, { from: "user" });
   const o = program.opts() as Record<string, unknown>;
 
   const scenesRoot = String(o.scenesRoot);
-  const templateName = String(o.templateName);
   const out = String(o.out);
   const compact = Boolean(o.compact);
+  const mergeAll = Boolean(o.all);
 
-  const rows = await mergeResults(scenesRoot, templateName);
-  await writeFile(out, JSON.stringify(rows, null, compact ? 0 : 2) + "\n", "utf-8");
-  console.log(`Merged ${rows.length} scenes into ${out}`);
+  if (mergeAll) {
+    const statusTsv = String(o.statusTsv);
+    const tsv = readFileSync(statusTsv, "utf-8");
+    const templates: string[] = [];
+    for (const line of tsv.trim().split("\n")) {
+      const [tpl, status] = line.split("\t");
+      if (tpl && status === "OK") templates.push(tpl.trim());
+    }
+    const all: SceneRow[] = [];
+    for (const tpl of templates.sort()) {
+      const rows = await mergeResults(scenesRoot, tpl);
+      all.push(...rows);
+      console.error(`  ${tpl}: ${rows.length} scenes`);
+    }
+    writeFileSync(out, JSON.stringify(all, null, compact ? 0 : 2) + "\n", "utf-8");
+    console.log(`Merged ${all.length} scenes from ${templates.length} templates into ${out}`);
+  } else {
+    const templateName = String(o.templateName);
+    const rows = await mergeResults(scenesRoot, templateName);
+    await writeFile(out, JSON.stringify(rows, null, compact ? 0 : 2) + "\n", "utf-8");
+    console.log(`Merged ${rows.length} scenes (${templateName}) into ${out}`);
+  }
   return 0;
 }
 

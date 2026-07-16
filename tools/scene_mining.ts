@@ -201,15 +201,16 @@ async function main(a: string[]): Promise<number> {
     });
 
   withCommon(program.command("results"))
-    .description("Merge all result.json into a flat JSON array -> output/merged_results.json.")
+    .description("Merge result.json into a flat JSON array -> output/merged_results.json.")
+    .option("--all", "merge ALL templates from sweep_status.tsv", false)
+    .option("--out <path>", "output JSON path")
     .action(async (_arg, cmd) => {
       const o = toGlobalOpts(optsOf(cmd));
-      const rc = await resultsMain([
-        "--scenes-root",
-        o.scenesRoot,
-        "--template-name",
-        o.templateName,
-      ]);
+      const extra = optsOf(cmd);
+      const args = ["--scenes-root", o.scenesRoot, "--template-name", o.templateName];
+      if (extra.all) args.push("--all");
+      if (extra.out) args.push("--out", String(extra.out));
+      const rc = await resultsMain(args);
       exit(rc);
     });
 

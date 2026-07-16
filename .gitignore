@@ -36,3 +36,5 @@ event:\ done
 **/.claude/**
 **/.pytest_cache/**
 **/template/**
+**/output/**
+**/script/**
